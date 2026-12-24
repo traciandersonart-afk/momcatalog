@@ -759,6 +759,23 @@ html{scroll-padding-top:76px}
 .kit-card-forms a{color:#B83A2E;font-weight:800}
 .kit-card-buy{margin-top:auto;align-self:stretch;text-align:center;white-space:normal;line-height:1.25}
 @media (min-width:760px){.flag-feature{grid-template-columns:minmax(220px,320px) 1fr;padding:30px;gap:32px}}
+/* 2027 house systems banner */
+.hs-feature{background:#FBF6EC;padding:26px 0 6px}
+.hs-box{display:grid;grid-template-columns:minmax(0,0.8fr) minmax(0,1.3fr);gap:34px;align-items:center;background:#F3E7CF;border:3px solid #1F2E4A;border-radius:22px;padding:28px 36px;box-shadow:0 10px 26px rgba(31,46,74,.12);position:relative;overflow:hidden}
+.hs-box:before{content:"";position:absolute;left:0;right:0;top:0;height:8px;background:#B83A2E}
+.hs-art{display:flex;justify-content:center}
+.hs-art img{width:min(100%,250px);border:1px solid #E6D6B4;border-radius:6px;box-shadow:0 8px 20px rgba(31,46,74,.22);background:#fff;transform:rotate(-2deg)}
+.hs-kicker{margin:0 0 10px;font-weight:800;font-size:14px;letter-spacing:.12em;text-transform:uppercase;color:#B83A2E}
+.hs-copy h2{margin:0 0 12px;font-family:var(--serif);font-weight:900;font-size:clamp(28px,3vw,40px);line-height:1.12;color:#1F2E4A;text-align:left;text-wrap:balance}
+.hs-copy p.hs-text{margin:0 0 14px;color:#1F2E4A;font-size:19px}
+.hs-list{list-style:none;margin:0 0 20px;padding:0;display:grid;gap:6px;color:#1F2E4A;font-weight:600}
+.hs-list li{display:flex;gap:10px;align-items:flex-start}
+.hs-list li:before{content:"";flex:none;width:12px;height:12px;margin-top:8px;border-radius:50%;background:#D9A033;border:2px solid #1F2E4A}
+.hs-actions{display:flex;flex-wrap:wrap;align-items:center;gap:14px 20px}
+.hs-btn{display:inline-flex;align-items:center;justify-content:center;min-height:58px;padding:14px 28px;border-radius:999px;background:#B83A2E;border:3px solid #B83A2E;color:#fff;font-weight:800;font-size:19px;text-decoration:none;box-shadow:0 4px 0 #7E261D}
+.hs-btn:hover,.hs-btn:focus-visible{background:#962E24;border-color:#962E24;color:#fff}
+.hs-more{color:#1F2E4A;font-weight:800;text-decoration:underline;text-underline-offset:3px}
+@media (max-width:760px){.hs-box{grid-template-columns:minmax(0,1fr);gap:20px;padding:26px 18px 24px;text-align:center}.hs-art img{width:min(70%,230px)}.hs-copy h2{text-align:center}.hs-list{text-align:left;max-width:380px;margin-left:auto;margin-right:auto}.hs-actions{flex-direction:column;gap:14px}.hs-btn{width:100%;font-size:18px;padding:14px 18px}}
 </style>
 </head>
 <body>
@@ -797,6 +814,29 @@ html{scroll-padding-top:76px}
     <div class="mf-hero-art mc-hero-art">
       <p class="mc-bubble">Hi, I&#x27;m Ranger! Pick one helper for the thing bugging you most. I&#x27;ll draft, and you decide.</p>
       <img src="assets/ranger-girl.webp" alt="Ranger the robot giving a thumbs up" width="689" height="831" fetchpriority="high" decoding="async">
+    </div>
+  </div>
+</section>
+
+<section class="hs-feature" aria-labelledby="hs-feature-title">
+  <div class="wrap">
+    <div class="hs-box" id="house-systems-2027">
+      <a class="hs-art" href="/2027-house-systems/" aria-label="See the 7 house systems for 2027"><img src="assets/printables/moms/2027-house-systems-checklist.webp" alt="The free 2027 House Systems Checklist, a 1-page printable with all 7 systems and checkboxes" width="700" height="906" loading="lazy" decoding="async"></a>
+      <div class="hs-copy">
+        <p class="hs-kicker">New for 2027 &middot; Free</p>
+        <h2 id="hs-feature-title">7 House Systems That Run Themselves in 2027</h2>
+        <p class="hs-text">Start 2027 doing less. Seven simple house systems you set up once, with fill-in prompts ready to copy and paste.</p>
+        <ul class="hs-list">
+          <li>Sunday reset, dinners, family calendar, laundry, bills, overwhelm and homeschool rhythm</li>
+          <li>A 2-minute setup for each system</li>
+          <li>Fill-in prompts that work in any AI chat</li>
+          <li>A free 1-page checklist for the fridge</li>
+        </ul>
+        <div class="hs-actions">
+          <a class="hs-btn" href="/2027-house-systems/">See the 7 systems</a>
+          <a class="hs-more" href="/printables/files/2027-House-Systems-Checklist.pdf" download>Download the free checklist</a>
+        </div>
+      </div>
     </div>
   </div>
 </section>
