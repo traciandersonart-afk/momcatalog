@@ -1844,6 +1844,32 @@ footer p{max-width:680px;margin:8px auto}
 @media (max-width:1000px){.fk-grid{grid-template-columns:repeat(2,1fr)}}
 @media (max-width:640px){.fk-grid{grid-template-columns:1fr}}
 </style>
+<style>
+/* Dec 25, 2026: digital books shelf */
+.db-shelf{background:#F3E7CF;padding:48px 0 52px;border-top:2px solid #E6D6B4;border-bottom:2px solid #E6D6B4}
+.db-bundle{display:grid;gap:22px;align-items:center;background:#FFFDF7;border:3px solid #1F2E4A;border-top:8px solid #D9A033;border-radius:20px;padding:22px;max-width:900px;margin:28px auto 26px;box-shadow:5px 5px 0 rgba(31,46,74,.16);text-align:left}
+.db-bundle .db-cover img{width:100%;height:auto;border:2px solid #E6D6B4;border-radius:12px;display:block}
+.db-kicker{margin:0;font-weight:800;font-size:13px;letter-spacing:.12em;text-transform:uppercase;color:#B83A2E}
+.db-bundle h3{margin:6px 0 8px;font-size:clamp(24px,4vw,32px);font-family:var(--serif);font-weight:900;color:#1F2E4A;line-height:1.15}
+.db-bundle h3 a{color:#1F2E4A;text-decoration:none}
+.db-bundle p{margin:0 0 14px;color:#1F2E4A}
+.db-save{display:inline-block;vertical-align:middle;background:#B83A2E;color:#fff;font-family:var(--sans);font-weight:800;font-size:13px;border-radius:999px;padding:2px 10px;margin-left:4px;white-space:nowrap}
+.db-grid{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:22px}
+.db-card{background:#FFFDF7;border:2px solid #1F2E4A;border-top:7px solid #D9A033;border-radius:16px;overflow:hidden;display:flex;flex-direction:column;box-shadow:4px 4px 0 rgba(31,46,74,.18);text-align:left}
+.db-card .db-cover{display:block;padding:14px 14px 0}
+.db-card .db-cover img{width:100%;height:auto;aspect-ratio:1/1;object-fit:contain;border:2px solid #E6D6B4;border-radius:10px;background:#FBF6EC;display:block}
+.db-body{padding:14px 16px 18px;display:flex;flex-direction:column;gap:8px;flex:1}
+.db-body h3{margin:0;font-size:20px;line-height:1.2;font-family:var(--serif);font-weight:900;color:#1F2E4A}
+.db-body h3 a{color:#1F2E4A;text-decoration:none}
+.db-body h3 a:hover{text-decoration:underline}
+.db-price{display:inline-block;vertical-align:middle;background:#B83A2E;color:#fff;font-family:var(--sans);font-weight:800;font-size:13px;border-radius:999px;padding:2px 10px;margin-left:4px}
+.db-body p{margin:0;font-size:15.5px;line-height:1.5;color:#1F2E4A}
+.db-fmt{font-size:14.5px;color:#55607A;font-weight:700}
+.db-buy{margin-top:auto;align-self:stretch;text-align:center;white-space:normal;line-height:1.25}
+@media (min-width:760px){.db-bundle{grid-template-columns:minmax(220px,320px) 1fr;padding:30px;gap:32px}}
+@media (max-width:1000px){.db-grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media (max-width:640px){.db-grid{grid-template-columns:1fr}.db-bundle{text-align:center}.db-bundle .db-cover img{max-width:280px;margin:0 auto}}
+</style>
 </head>
 <body>
 
@@ -2839,6 +2865,53 @@ Show total cost, what’s left at my price, a wholesale price at about half of r
           <p>A 10-page fillable playbook: brand voice card, listing draft worksheet, sounds-human edit checklist, AI disclosure &amp; photo checklists and a customer reply worksheet, plus prompts.</p>
           <p class="fk-forms">Fillable PDF &middot; 10 pages &middot; <a href="/forms/#etsy-ai-listing-playbook">Try its free fill-in forms</a></p>
           <a class="btn btn-orange fk-buy" href="https://traciwithani.gumroad.com/l/baqjwr" target="_blank" rel="noopener">Get the Listing Playbook ($15)</a>
+        </div>
+      </li>
+    </ul>
+  </div>
+</section>
+
+<section id="digital-books" class="db-shelf" aria-labelledby="digital-books-title">
+  <div class="wrap">
+    <p class="kicker">New &middot; instant download</p>
+    <h2 id="digital-books-title">Digital Books (Instant PDF + EPUB Download)</h2>
+    <div class="pine" aria-hidden="true"><svg viewBox="0 0 18 22"><path d="M9 0l5 7h-3l4 6h-4l5 7H1l5-7H2l4-6H4z"/></svg></div>
+    <p class="lede">Plain-English books for using your phone and AI to make dinner, run the house, and handle screen time. Buy once, download right away, and read on your phone, tablet, or computer.</p>
+    <div class="db-bundle">
+      <a class="db-cover" href="https://traciwithani.gumroad.com/l/qnvmkg" target="_blank" rel="noopener"><img src="/assets/books/tech-sanity-3-book-bundle.webp" alt="The 3-Book Tech Sanity Bundle: The Phone-Powered Kitchen, The Automated Home Playbook, and The Kid Tech &amp; Screen-Time Sanity Guide" width="600" height="600" loading="lazy" decoding="async"></a>
+      <div>
+        <p class="db-kicker">Bundle &middot; all 3 books</p>
+        <h3><a href="https://traciwithani.gumroad.com/l/qnvmkg" target="_blank" rel="noopener">3-Book Tech Sanity Bundle</a> <span class="db-save">$17 &middot; Save $4</span></h3>
+        <p>All three books in one download, each as a PDF and an EPUB. That&#x27;s $4 less than buying them one at a time.</p>
+        <a class="btn btn-orange db-buy" href="https://traciwithani.gumroad.com/l/qnvmkg" target="_blank" rel="noopener">Get the 3-book bundle ($17)</a>
+      </div>
+    </div>
+    <ul class="db-grid">
+      <li class="db-card">
+        <a class="db-cover" href="https://traciwithani.gumroad.com/l/dofszk" target="_blank" rel="noopener"><img src="/assets/books/phone-powered-kitchen.webp" alt="Cover of The Phone-Powered Kitchen by Traci Anderson" width="600" height="600" loading="lazy" decoding="async"></a>
+        <div class="db-body">
+          <h3><a href="https://traciwithani.gumroad.com/l/dofszk" target="_blank" rel="noopener">The Phone-Powered Kitchen</a> <span class="db-price">$7</span></h3>
+          <p>Snap your fridge, plan dinner in minutes, and cook hands-free with your phone and AI.</p>
+          <p class="db-fmt">PDF + EPUB &middot; instant download</p>
+          <a class="btn btn-orange db-buy" href="https://traciwithani.gumroad.com/l/dofszk" target="_blank" rel="noopener">Get The Phone-Powered Kitchen ($7)</a>
+        </div>
+      </li>
+      <li class="db-card">
+        <a class="db-cover" href="https://traciwithani.gumroad.com/l/bvzamy" target="_blank" rel="noopener"><img src="/assets/books/automated-home-playbook.webp" alt="Cover of The Automated Home Playbook by Traci Anderson" width="600" height="600" loading="lazy" decoding="async"></a>
+        <div class="db-body">
+          <h3><a href="https://traciwithani.gumroad.com/l/bvzamy" target="_blank" rel="noopener">The Automated Home Playbook</a> <span class="db-price">$7</span></h3>
+          <p>Simple phone and AI systems for meals, bills, schedules, and calmer weeks.</p>
+          <p class="db-fmt">PDF + EPUB &middot; instant download</p>
+          <a class="btn btn-orange db-buy" href="https://traciwithani.gumroad.com/l/bvzamy" target="_blank" rel="noopener">Get The Automated Home Playbook ($7)</a>
+        </div>
+      </li>
+      <li class="db-card">
+        <a class="db-cover" href="https://traciwithani.gumroad.com/l/larbym" target="_blank" rel="noopener"><img src="/assets/books/kid-tech-sanity-guide.webp" alt="Cover of The Kid Tech &amp; Screen-Time Sanity Guide by Traci Anderson" width="600" height="600" loading="lazy" decoding="async"></a>
+        <div class="db-body">
+          <h3><a href="https://traciwithani.gumroad.com/l/larbym" target="_blank" rel="noopener">The Kid Tech &amp; Screen-Time Sanity Guide</a> <span class="db-price">$7</span></h3>
+          <p>Calm rules, age-by-age guardrails, and no-battle phone habits for real families.</p>
+          <p class="db-fmt">PDF + EPUB &middot; instant download</p>
+          <a class="btn btn-orange db-buy" href="https://traciwithani.gumroad.com/l/larbym" target="_blank" rel="noopener">Get the Kid Tech Guide ($7)</a>
         </div>
       </li>
     </ul>
