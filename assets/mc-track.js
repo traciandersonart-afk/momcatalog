@@ -306,11 +306,26 @@
     }
   } catch (e) {}
 
+  // Embedded MailerLite signup: count submit clicks only. Never reads the email field.
+  var lastOptin = 0;
+  function trackOptinSubmit(t) {
+    var btn = t.closest("button, input[type='submit']");
+    if (!btn) return;
+    var type = (btn.getAttribute("type") || (btn.tagName === "BUTTON" ? "submit" : "")).toLowerCase();
+    if (type !== "submit") return;
+    if (!btn.closest("[data-mc-optin], .ml-embedded")) return;
+    var now = Date.now();
+    if (now - lastOptin < 1500) return;
+    lastOptin = now;
+    send("opt_in_click", {provider: "mailerlite", source_page: location.pathname});
+  }
+
   function onClick(e) {
     try {
       if (e.type === "auxclick" && e.button !== 1) return;
       var t=element(e);
       if (!t) return;
+      if (e.type === "click") trackOptinSubmit(t);
       var a=t.closest("a[href]");
       if (a) { trackLink(a); return; }
       if (e.type === "click") {
