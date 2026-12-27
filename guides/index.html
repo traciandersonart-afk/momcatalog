@@ -1912,6 +1912,45 @@ a.mcb-print-link{text-align:left;justify-content:flex-start}
 @media print{.mcb-section,.mcb-preview,.mcb-after-prompt,.mcb-secondary,.mcb-print,.mcb-hero-reset{display:none!important}}
 </style>
 <style id="mc-footer-touch">@media (max-width:768px){footer .links{gap:0 22px}footer .links a{display:inline-flex;align-items:center;justify-content:center;min-height:44px;min-width:44px;box-sizing:border-box}}</style>
+<style id="mc-mobile-trim">
+/* Dec 27, 2026: shorter mobile scroll. Desktop (>=760px) stays fully open. */
+details.mc-fold{display:block;margin:0;padding:0;border:0}
+details.mc-fold>summary.mc-fold-sum{display:none}
+@media (min-width:760px){details.mc-fold{display:contents}}
+@media (max-width:759px){
+  details.mc-fold{margin:10px 14px;background:#FFFDF7;border:2px solid #1F2E4A;border-radius:16px;box-shadow:3px 3px 0 rgba(31,46,74,.16);overflow:hidden}
+  details.mc-fold>summary.mc-fold-sum{display:flex;align-items:center;justify-content:space-between;gap:12px;min-height:56px;padding:10px 16px;cursor:pointer;list-style:none;background:#F3E7CF;color:#1F2E4A;font-family:var(--serif,'Fraunces',Georgia,serif);font-weight:900;font-size:20px;line-height:1.2;text-align:left}
+  details.mc-fold>summary.mc-fold-sum::-webkit-details-marker{display:none}
+  details.mc-fold>summary.mc-fold-sum::after{content:"+";flex:0 0 auto;display:inline-flex;align-items:center;justify-content:center;width:32px;height:32px;border-radius:50%;background:#1F2E4A;color:#FBF6EC;font-family:var(--sans,'Nunito',sans-serif);font-size:22px;font-weight:800}
+  details.mc-fold[open]>summary.mc-fold-sum::after{content:"\2212"}
+  details.mc-fold>summary.mc-fold-sum:focus-visible{outline:3px solid #B83A2E;outline-offset:-3px}
+  details.mc-fold .mc-fold-text{flex:1 1 auto;min-width:0}
+  details.mc-fold .mc-fold-count{display:block;margin-top:2px;font-family:var(--sans,'Nunito',sans-serif);font-weight:700;font-size:14px;color:#55607A}
+  details.mc-fold>section{padding-top:18px!important;padding-bottom:22px!important}
+  details.mc-fold>section.momsec{margin-top:0!important}
+}
+
+@media (min-width:760px){details.mc-fold .guide-section{margin-top:36px}#guides-grid>details.mc-fold:first-of-type .guide-section{margin-top:16px}}
+@media (max-width:759px){
+  #guides-grid{display:block}
+  details.mc-fold .guide-section{margin-top:0}
+  details.mc-fold .guide-section>h3[id$="-title"]{display:none}
+  .guides{gap:12px;margin-top:14px}
+  .guide>a:first-child{display:block;background:#FBF6EC;border-bottom:2px solid var(--line,#E6D6B4)}
+  .guide>a:first-child img{width:100%;height:150px;aspect-ratio:auto;object-fit:contain;border-bottom:0;padding:6px 0;box-sizing:border-box}
+  .guide .body{padding:12px 14px 14px}
+  .guide h3{font-size:21px;margin:3px 0 6px}
+  .guide .chat-badge{font-size:13px;line-height:1.3;padding:5px 9px}
+  .guide .body>p{font-size:15.5px;line-height:1.45;margin:0 0 8px}
+  .guide .try{margin-top:8px}
+  .guide .try summary{min-height:44px;display:flex;align-items:center;justify-content:center}
+  .guide .buy{padding-top:8px;gap:8px}
+  .guide .buy .btn{min-height:44px}
+  .guide .share-bar{margin:8px 0 0}
+  .guide .share-bar .share-btn{min-height:44px}
+  .bundles{margin-top:0}
+}
+</style>
 </head>
 <body>
 
@@ -1969,7 +2008,9 @@ a.mcb-print-link{text-align:left;justify-content:flex-start}
 
     <div id="guides-grid">
 
-    <section class="guide-section" id="cat-family-home" aria-labelledby="cat-family-home-title">
+    <details class="mc-fold" open>
+<summary class="mc-fold-sum"><span class="mc-fold-text"><span class="mc-fold-label">Family &amp; home</span> <span class="mc-fold-count">12 guides</span></span></summary>
+<section class="guide-section" id="cat-family-home" aria-labelledby="cat-family-home-title">
       <h3 id="cat-family-home-title">Family &amp; home</h3>
       <p class="lede cat-line">Run the house, help the kids, plan the week, and keep the pets and the car in shape.</p>
       <div class="guides">
@@ -2493,9 +2534,12 @@ Read-only: never tell me to click a link. Never ask for account numbers or passw
 
       </div>
     </section>
+</details>
 
 
-    <section class="guide-section" id="cat-parents" aria-labelledby="cat-parents-title">
+    <details class="mc-fold" open>
+<summary class="mc-fold-sum"><span class="mc-fold-text"><span class="mc-fold-label">Caring for your parents</span> <span class="mc-fold-count">2 guides</span></span></summary>
+<section class="guide-section" id="cat-parents" aria-labelledby="cat-parents-title">
       <h3 id="cat-parents-title">Caring for your parents</h3>
       <p class="lede cat-line">Helping Mom or Dad get comfortable with a helper, and keeping meds, appointments, bills, and insurance in one place.</p>
       <div class="guides">
@@ -2585,9 +2629,12 @@ Read-only: never tell me to click a link. Never ask for account numbers or passw
       </article>
       </div>
     </section>
+</details>
 
 
-    <section class="guide-section" id="cat-life-adhd" aria-labelledby="cat-life-adhd-title">
+    <details class="mc-fold" open>
+<summary class="mc-fold-sum"><span class="mc-fold-text"><span class="mc-fold-label">ADHD &amp; daily life</span> <span class="mc-fold-count">2 guides</span></span></summary>
+<section class="guide-section" id="cat-life-adhd" aria-labelledby="cat-life-adhd-title">
       <h3 id="cat-life-adhd-title">ADHD &amp; daily life</h3>
       <p class="lede cat-line">Everyday planning in small steps, and a kinder restart.</p>
       <div class="guides">
@@ -2672,10 +2719,13 @@ Draft only: I send, buy, and book everything myself. Never ask for passwords or 
 
       </div>
     </section>
+</details>
 
 
 
-    <section class="guide-section" id="cat-shop" aria-labelledby="cat-shop-title">
+    <details class="mc-fold" open>
+<summary class="mc-fold-sum"><span class="mc-fold-text"><span class="mc-fold-label">Makers &amp; Etsy sellers</span> <span class="mc-fold-count">4 guides</span></span></summary>
+<section class="guide-section" id="cat-shop" aria-labelledby="cat-shop-title">
       <h3 id="cat-shop-title">Makers &amp; Etsy sellers</h3>
       <p class="lede cat-line">For the shop, the studio, and the maker who wants the busywork off their plate.</p>
       <div class="guides">
@@ -2852,16 +2902,22 @@ Show total cost, what’s left at my price, a wholesale price at about half of r
       </article>
       </div>
     </section>
+</details>
       <!-- Pending funny and serious guides (Nos. 28–37) appear here in their category only after they are live on Gumroad. -->
     </div>
-    <div class="bundles">
+    <details class="mc-fold" open>
+<summary class="mc-fold-sum"><span class="mc-fold-text"><span class="mc-fold-label">Guide bundles</span> <span class="mc-fold-count">3 bundles</span></span></summary>
+<div class="bundles">
       <a class="bundle" href="https://traciwithani.gumroad.com/l/eeouxn" target="_blank" rel="noopener"><img class="bundle-cover" src="/assets/cover-bundle-homeschool.jpg" alt="Cover of The Homeschool Bundle: Elementary, Junior High and High School helpers" width="960" height="720"><span><b>The Homeschool Bundle</b>Elementary, Junior High and High School · save $6</span><span class="p">$27</span></a>
       <a class="bundle" href="https://traciwithani.gumroad.com/l/upjjnq" target="_blank" rel="noopener"><img class="bundle-cover" src="/assets/cover-bundle-original-four.jpg" alt="Cover of the Original Four Guides Bundle: guides 1, 2, 3, and 4" width="960" height="720"><span><b>Original Four Guides Bundle</b>The original four: Seller, Family, ADHD, and Maker's</span><span class="p">$39</span></a>
       <a class="bundle" href="https://traciwithani.gumroad.com/l/ofebvq" target="_blank" rel="noopener"><img class="bundle-cover" src="/assets/cover-bundle-maker.jpg" alt="Cover of The Maker Bundle: Seller's Daily Helper and Maker's Back Office" width="960" height="720"><span><b>The Maker Bundle</b>Seller's Daily Helper + Maker's Back Office</span><span class="p">$25</span></a>
     </div>
+</details>
   </div>
 </section>
 
+<details class="mc-fold" open>
+<summary class="mc-fold-sum"><span class="mc-fold-text"><span class="mc-fold-label">Ranger&#x27;s fill-in kits</span> <span class="mc-fold-count">6 fillable PDF kits</span></span></summary>
 <section id="fill-in-kits" class="fk-section" aria-labelledby="fk-title">
   <div class="wrap">
     <p class="kicker">New &middot; fillable PDF kits</p>
@@ -2932,7 +2988,10 @@ Show total cost, what’s left at my price, a wholesale price at about half of r
     </ul>
   </div>
 </section>
+</details>
 
+<details class="mc-fold" open>
+<summary class="mc-fold-sum"><span class="mc-fold-text"><span class="mc-fold-label">The 2027 AI Vision Board &amp; Party Kit</span> <span class="mc-fold-count">$9 printable PDF kit</span></span></summary>
 <section id="vision-board-kit" class="vb-kit" aria-labelledby="vb-kit-title">
   <div class="wrap">
     <div class="vb-kit-box">
@@ -2949,7 +3008,10 @@ Show total cost, what’s left at my price, a wholesale price at about half of r
     </div>
   </div>
 </section>
+</details>
 
+<details class="mc-fold" open>
+<summary class="mc-fold-sum"><span class="mc-fold-text"><span class="mc-fold-label">Digital books</span> <span class="mc-fold-count">The $17 3-book bundle + 3 books at $7</span></span></summary>
 <section id="digital-books" class="db-shelf" aria-labelledby="digital-books-title">
   <div class="wrap">
     <p class="kicker">New &middot; instant download</p>
@@ -2996,6 +3058,7 @@ Show total cost, what’s left at my price, a wholesale price at about half of r
     </ul>
   </div>
 </section>
+</details>
 
 <section id="faq" class="sageband" aria-labelledby="faq-heading">
   <div class="wrap">
@@ -3070,6 +3133,8 @@ Show total cost, what’s left at my price, a wholesale price at about half of r
   </div>
 </section>
 
+<details class="mc-fold" open>
+<summary class="mc-fold-sum"><span class="mc-fold-text"><span class="mc-fold-label">Optional one-click templates</span> <span class="mc-fold-count">For paid helper plans</span></span></summary>
 <section id="templates" class="tpl-wrap">
   <div class="wrap">
     <p class="kicker">Optional upgrade</p>
@@ -3106,6 +3171,7 @@ Show total cost, what’s left at my price, a wholesale price at about half of r
     <p class="tpl-note">Need a quick calculator? Try the <a href="/tools/">free tools</a>.</p>
   </div>
 </section>
+</details>
 
 
 <section class="coming">
@@ -3159,5 +3225,40 @@ Show total cost, what’s left at my price, a wholesale price at about half of r
 <script src="/assets/mc-track.js" defer></script>
 <script src="/assets/copy-prompt.js" defer></script>
 <script data-goatcounter="https://fieldguidetobots.goatcounter.com/count" async src="//gc.zgo.at/count.js"></script>
+<script id="mc-mobile-trim-js">
+(function(){
+  var folds=[].slice.call(document.querySelectorAll('details.mc-fold'));
+  if(!folds.length) return;
+  var mq=window.matchMedia('(min-width: 760px)');
+  function foldFor(el){ if(!el) return null; if(el.matches && el.matches('details.mc-fold')) return el; var f=el.closest('details.mc-fold'); if(f) return f; var inner=el.querySelector && el.querySelector('details.mc-fold'); return inner||null; }
+  function openHash(){
+    var id=decodeURIComponent((location.hash||'').slice(1)); if(!id) return;
+    var el=document.getElementById(id); if(!el) return;
+    var f=foldFor(el); var opened=false;
+    while(f){ if(!f.open){f.open=true; opened=true;} f=f.parentElement && f.parentElement.closest('details.mc-fold'); }
+    var d=el.closest('details'); while(d){ d.open=true; d=d.parentElement && d.parentElement.closest('details'); }
+    if(opened || !mq.matches){ setTimeout(function(){ el.scrollIntoView(); },30); }
+  }
+  function apply(){
+    folds.forEach(function(d){ d.open = mq.matches ? true : false; });
+    if(mq.matches){ folds.forEach(function(d){ d.open=true; }); }
+    openHash();
+  }
+  folds.forEach(function(d){
+    d.addEventListener('toggle', function(){ if(mq.matches && !d.open) d.open=true; });
+  });
+  apply();
+  if(mq.addEventListener) mq.addEventListener('change', apply); else if(mq.addListener) mq.addListener(apply);
+  window.addEventListener('hashchange', openHash);
+  document.addEventListener('click', function(e){
+    var a=e.target.closest && e.target.closest('a[href*="#"]'); if(!a) return;
+    var h=a.getAttribute('href')||''; var i=h.indexOf('#'); if(i<0) return;
+    var path=h.slice(0,i); if(path && path!==location.pathname && !(location.pathname==='/' && path==='/')) return;
+    var id=h.slice(i+1); if(!id) return;
+    setTimeout(function(){ var el=document.getElementById(id); if(!el) return; var f=foldFor(el); if(f && !f.open){ f.open=true; el.scrollIntoView(); } var dd=el.closest('details'); if(dd && !dd.open){ dd.open=true; } },0);
+  }, true);
+  window.addEventListener('beforeprint', function(){ folds.forEach(function(d){ d.open=true; }); });
+})();
+</script>
 </body>
 </html>

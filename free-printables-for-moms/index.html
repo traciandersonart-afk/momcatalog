@@ -534,6 +534,37 @@ a.mcb-print-link{text-align:left;justify-content:flex-start}
 .mc-optin .ml-embedded #mlb2-50414478.ml-form-embedContainer .ml-form-embedWrapper .ml-form-embedBody .ml-form-embedSubmit button:focus-visible{outline:3px solid #D9A033;outline-offset:2px}
 @media (max-width:480px){.mc-optin{padding:20px 12px 36px}.mc-optin-card{padding:22px 14px 18px;border-radius:16px}.mc-optin-card>p{font-size:16px}}
 </style>
+<style id="mc-mobile-trim">
+/* Dec 27, 2026: shorter mobile scroll. Desktop (>=760px) stays fully open. */
+details.mc-fold{display:block;margin:0;padding:0;border:0}
+details.mc-fold>summary.mc-fold-sum{display:none}
+@media (min-width:760px){details.mc-fold{display:contents}}
+@media (max-width:759px){
+  details.mc-fold{margin:10px 14px;background:#FFFDF7;border:2px solid #1F2E4A;border-radius:16px;box-shadow:3px 3px 0 rgba(31,46,74,.16);overflow:hidden}
+  details.mc-fold>summary.mc-fold-sum{display:flex;align-items:center;justify-content:space-between;gap:12px;min-height:56px;padding:10px 16px;cursor:pointer;list-style:none;background:#F3E7CF;color:#1F2E4A;font-family:var(--serif,'Fraunces',Georgia,serif);font-weight:900;font-size:20px;line-height:1.2;text-align:left}
+  details.mc-fold>summary.mc-fold-sum::-webkit-details-marker{display:none}
+  details.mc-fold>summary.mc-fold-sum::after{content:"+";flex:0 0 auto;display:inline-flex;align-items:center;justify-content:center;width:32px;height:32px;border-radius:50%;background:#1F2E4A;color:#FBF6EC;font-family:var(--sans,'Nunito',sans-serif);font-size:22px;font-weight:800}
+  details.mc-fold[open]>summary.mc-fold-sum::after{content:"\2212"}
+  details.mc-fold>summary.mc-fold-sum:focus-visible{outline:3px solid #B83A2E;outline-offset:-3px}
+  details.mc-fold .mc-fold-text{flex:1 1 auto;min-width:0}
+  details.mc-fold .mc-fold-count{display:block;margin-top:2px;font-family:var(--sans,'Nunito',sans-serif);font-weight:700;font-size:14px;color:#55607A}
+  details.mc-fold>section{padding-top:18px!important;padding-bottom:22px!important}
+  details.mc-fold>section.momsec{margin-top:0!important}
+}
+
+@media (max-width:699px){
+  .prgrid{gap:12px}
+  .prcard{grid-template-columns:92px minmax(0,1fr);gap:12px;padding:12px;align-items:start}
+  .prcard>a:first-child{display:block}
+  .prcard img{width:92px}
+  .prcard .mom-tag{font-size:11.5px;padding:3px 8px;line-height:1.3}
+  .prcard h2,.prcard.prfeat h2{font-size:1.15rem;margin:4px 0 6px}
+  .prcard p{font-size:15px;line-height:1.4}
+  .prcard .btn{min-height:44px}
+  .prcard .meta{margin-top:6px}
+  details.mc-fold .prgrid{padding:0 10px}
+}
+</style>
 </head>
 
 <body class="mom-page">
@@ -744,7 +775,9 @@ If you need to know something, ask me first. Don't use ingredients I didn't list
         </div>
       </article>
       </div>
-  <section class="momsec" id="for-homeschool-moms" aria-labelledby="for-homeschool-moms-h">
+  <details class="mc-fold" open>
+<summary class="mc-fold-sum"><span class="mc-fold-text"><span class="mc-fold-label">For homeschool moms</span> <span class="mc-fold-count">4 free printables</span></span></summary>
+<section class="momsec" id="for-homeschool-moms" aria-labelledby="for-homeschool-moms-h">
     <div class="momsec-head">
       <span class="mom-tag">Free printables · homeschool</span>
       <h2 id="for-homeschool-moms-h">For homeschool moms</h2>
@@ -794,7 +827,10 @@ If you need to know something, ask me first. Don't use ingredients I didn't list
       </article>
     </div>
   </section>
-  <section class="momsec" id="for-sports-moms" aria-labelledby="for-sports-moms-h">
+</details>
+  <details class="mc-fold" open>
+<summary class="mc-fold-sum"><span class="mc-fold-text"><span class="mc-fold-label">For sports moms</span> <span class="mc-fold-count">3 free printables</span></span></summary>
+<section class="momsec" id="for-sports-moms" aria-labelledby="for-sports-moms-h">
     <div class="momsec-head">
       <span class="mom-tag">Free printables · sports season</span>
       <h2 id="for-sports-moms-h">For sports moms</h2>
@@ -834,7 +870,10 @@ If you need to know something, ask me first. Don't use ingredients I didn't list
       </article>
     </div>
   </section>
-  <section class="momsec" id="go-do-something-fun" aria-labelledby="go-do-something-fun-h">
+</details>
+  <details class="mc-fold" open>
+<summary class="mc-fold-sum"><span class="mc-fold-text"><span class="mc-fold-label">Go do something fun</span> <span class="mc-fold-count">8 free printables</span></span></summary>
+<section class="momsec" id="go-do-something-fun" aria-labelledby="go-do-something-fun-h">
     <div class="momsec-head">
       <span class="mom-tag">Free printables · family adventures</span>
       <h2 id="go-do-something-fun-h">Go do something fun</h2>
@@ -924,6 +963,7 @@ If you need to know something, ask me first. Don't use ingredients I didn't list
       </article>
     </div>
   </section>
+</details>
       <div class="momnote">
         <h2>Printing tips</h2>
         <ul>
@@ -992,5 +1032,40 @@ If you need to know something, ask me first. Don't use ingredients I didn't list
 <script src="/assets/share.js" defer></script>
 <script src="/assets/mc-track.js" defer></script>
 <script data-goatcounter="https://fieldguidetobots.goatcounter.com/count" async src="//gc.zgo.at/count.js"></script>
+<script id="mc-mobile-trim-js">
+(function(){
+  var folds=[].slice.call(document.querySelectorAll('details.mc-fold'));
+  if(!folds.length) return;
+  var mq=window.matchMedia('(min-width: 760px)');
+  function foldFor(el){ if(!el) return null; if(el.matches && el.matches('details.mc-fold')) return el; var f=el.closest('details.mc-fold'); if(f) return f; var inner=el.querySelector && el.querySelector('details.mc-fold'); return inner||null; }
+  function openHash(){
+    var id=decodeURIComponent((location.hash||'').slice(1)); if(!id) return;
+    var el=document.getElementById(id); if(!el) return;
+    var f=foldFor(el); var opened=false;
+    while(f){ if(!f.open){f.open=true; opened=true;} f=f.parentElement && f.parentElement.closest('details.mc-fold'); }
+    var d=el.closest('details'); while(d){ d.open=true; d=d.parentElement && d.parentElement.closest('details'); }
+    if(opened || !mq.matches){ setTimeout(function(){ el.scrollIntoView(); },30); }
+  }
+  function apply(){
+    folds.forEach(function(d){ d.open = mq.matches ? true : false; });
+    if(mq.matches){ folds.forEach(function(d){ d.open=true; }); }
+    openHash();
+  }
+  folds.forEach(function(d){
+    d.addEventListener('toggle', function(){ if(mq.matches && !d.open) d.open=true; });
+  });
+  apply();
+  if(mq.addEventListener) mq.addEventListener('change', apply); else if(mq.addListener) mq.addListener(apply);
+  window.addEventListener('hashchange', openHash);
+  document.addEventListener('click', function(e){
+    var a=e.target.closest && e.target.closest('a[href*="#"]'); if(!a) return;
+    var h=a.getAttribute('href')||''; var i=h.indexOf('#'); if(i<0) return;
+    var path=h.slice(0,i); if(path && path!==location.pathname && !(location.pathname==='/' && path==='/')) return;
+    var id=h.slice(i+1); if(!id) return;
+    setTimeout(function(){ var el=document.getElementById(id); if(!el) return; var f=foldFor(el); if(f && !f.open){ f.open=true; el.scrollIntoView(); } var dd=el.closest('details'); if(dd && !dd.open){ dd.open=true; } },0);
+  }, true);
+  window.addEventListener('beforeprint', function(){ folds.forEach(function(d){ d.open=true; }); });
+})();
+</script>
 </body>
 </html>

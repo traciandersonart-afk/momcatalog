@@ -874,6 +874,39 @@ a.mcb-print-link{text-align:left;justify-content:flex-start}
 .mc-optin .ml-embedded #mlb2-50414478.ml-form-embedContainer .ml-form-embedWrapper .ml-form-embedBody .ml-form-embedSubmit button:focus-visible{outline:3px solid #D9A033;outline-offset:2px}
 @media (max-width:480px){.mc-optin{padding:20px 12px 36px}.mc-optin-card{padding:22px 14px 18px;border-radius:16px}.mc-optin-card>p{font-size:16px}}
 </style>
+<style id="mc-mobile-trim">
+/* Dec 27, 2026: shorter mobile scroll. Desktop (>=760px) stays fully open. */
+details.mc-fold{display:block;margin:0;padding:0;border:0}
+details.mc-fold>summary.mc-fold-sum{display:none}
+@media (min-width:760px){details.mc-fold{display:contents}}
+@media (max-width:759px){
+  details.mc-fold{margin:10px 14px;background:#FFFDF7;border:2px solid #1F2E4A;border-radius:16px;box-shadow:3px 3px 0 rgba(31,46,74,.16);overflow:hidden}
+  details.mc-fold>summary.mc-fold-sum{display:flex;align-items:center;justify-content:space-between;gap:12px;min-height:56px;padding:10px 16px;cursor:pointer;list-style:none;background:#F3E7CF;color:#1F2E4A;font-family:var(--serif,'Fraunces',Georgia,serif);font-weight:900;font-size:20px;line-height:1.2;text-align:left}
+  details.mc-fold>summary.mc-fold-sum::-webkit-details-marker{display:none}
+  details.mc-fold>summary.mc-fold-sum::after{content:"+";flex:0 0 auto;display:inline-flex;align-items:center;justify-content:center;width:32px;height:32px;border-radius:50%;background:#1F2E4A;color:#FBF6EC;font-family:var(--sans,'Nunito',sans-serif);font-size:22px;font-weight:800}
+  details.mc-fold[open]>summary.mc-fold-sum::after{content:"\2212"}
+  details.mc-fold>summary.mc-fold-sum:focus-visible{outline:3px solid #B83A2E;outline-offset:-3px}
+  details.mc-fold .mc-fold-text{flex:1 1 auto;min-width:0}
+  details.mc-fold .mc-fold-count{display:block;margin-top:2px;font-family:var(--sans,'Nunito',sans-serif);font-weight:700;font-size:14px;color:#55607A}
+  details.mc-fold>section{padding-top:18px!important;padding-bottom:22px!important}
+  details.mc-fold>section.momsec{margin-top:0!important}
+}
+
+@media (max-width:759px){
+  .mc-grid{gap:12px}
+  .mc-card{display:grid;grid-template-columns:100px minmax(0,1fr);align-items:stretch}
+  .mc-card .mc-cover{display:flex;align-items:center;justify-content:center;background:#FBF6EC;padding:6px}
+  .mc-card .mc-cover img{width:100%;height:auto;max-height:120px;object-fit:contain}
+  .mc-card-body{padding:10px 12px 12px;gap:6px}
+  .mc-card h3{font-size:17px}
+  .mc-card p{font-size:15px;line-height:1.4}
+  .mc-card a.mc-see,.mc-card .btn{min-height:44px;display:inline-flex;align-items:center}
+  .db-grid{gap:12px}
+  .db-card{display:grid;grid-template-columns:100px minmax(0,1fr);align-items:stretch}
+  .db-card .db-cover{padding:8px;display:flex;align-items:center}
+  .db-card .db-body{padding:10px 12px 12px}
+}
+</style>
 </head>
 <body>
 
@@ -982,6 +1015,8 @@ a.mcb-print-link{text-align:left;justify-content:flex-start}
   </div>
 </section>
 
+<details class="mc-fold" open>
+<summary class="mc-fold-sum"><span class="mc-fold-text"><span class="mc-fold-label">Digital books</span> <span class="mc-fold-count">The $17 3-book bundle + 3 books at $7</span></span></summary>
 <section id="digital-books" class="db-shelf" aria-labelledby="digital-books-title">
   <div class="wrap">
     <p class="kicker">New &middot; instant download</p>
@@ -1028,6 +1063,7 @@ a.mcb-print-link{text-align:left;justify-content:flex-start}
     </ul>
   </div>
 </section>
+</details>
 
 <section class="fillin-feature" aria-labelledby="fillin-title">
   <div class="wrap">
@@ -1158,6 +1194,8 @@ a.mcb-print-link{text-align:left;justify-content:flex-start}
   </div>
 </section>
 
+<details class="mc-fold" open>
+<summary class="mc-fold-sum"><span class="mc-fold-text"><span class="mc-fold-label">Meet the helpers</span> <span class="mc-fold-count">12 plain-English AI helper guides</span></span></summary>
 <section id="ai-helpers" class="mc-band" aria-labelledby="helpers-title">
   <div class="wrap">
     <p class="kicker mf-kicker">AI helpers for moms</p>
@@ -1281,7 +1319,10 @@ a.mcb-print-link{text-align:left;justify-content:flex-start}
     <p class="mc-ranger-note"><img src="assets/ranger-girl.webp" alt="" width="689" height="831" loading="lazy"><span><b>Ranger says:</b> You don&#x27;t need every helper. Pick the one for the job that bugs you most, and let it do the first draft.</span></p>
   </div>
 </section>
+</details>
 
+<details class="mc-fold" open>
+<summary class="mc-fold-sum"><span class="mc-fold-text"><span class="mc-fold-label">Free tools you can try right now</span> <span class="mc-fold-count">9 free tools, no sign-up</span></span></summary>
 <section id="free-tools" class="mc-tools" aria-labelledby="tools-title">
   <div class="wrap">
     <p class="kicker mf-kicker">Free tools &middot; no sign-up</p>
@@ -1302,7 +1343,10 @@ a.mcb-print-link{text-align:left;justify-content:flex-start}
     <p class="mc-more"><a href="/tools/">See all the free tools</a></p>
   </div>
 </section>
+</details>
 
+<details class="mc-fold" open>
+<summary class="mc-fold-sum"><span class="mc-fold-text"><span class="mc-fold-label">Flip through the catalog</span> <span class="mc-fold-count">Kitchen, kids, home planning, road trips</span></span></summary>
 <section id="catalog" class="mc-catalog" aria-labelledby="catalog-title">
   <div class="wrap">
     <p class="kicker mf-kicker">Inside this catalog</p>
@@ -1318,7 +1362,10 @@ a.mcb-print-link{text-align:left;justify-content:flex-start}
     <p class="mc-more"><a class="btn btn-ghost" href="/free-printables-for-moms/">See all the free printables</a></p>
   </div>
 </section>
+</details>
 
+<details class="mc-fold" open>
+<summary class="mc-fold-sum"><span class="mc-fold-text"><span class="mc-fold-label">Free printables</span> <span class="mc-fold-count">For the fridge, no email needed</span></span></summary>
 <section id="free-printables" class="mf-prints" aria-labelledby="prints-title">
   <div class="wrap">
     <p class="kicker mf-kicker">Free &middot; print them today</p>
@@ -1354,6 +1401,7 @@ a.mcb-print-link{text-align:left;justify-content:flex-start}
     <p class="mf-print-more"><a class="btn btn-ghost" href="/free-printables-for-moms/">See all the free printables</a> <a class="mf-link" href="/printables/files/Busy-Moms-Printable-Pack.pdf" download>or grab the whole 11-page pack</a></p>
   </div>
 </section>
+</details>
 
 
 <section id="free-starters" class="mc-starters" aria-labelledby="starters-title">
@@ -1381,6 +1429,8 @@ a.mcb-print-link{text-align:left;justify-content:flex-start}
   </div>
 </section>
 
+<details class="mc-fold" open>
+<summary class="mc-fold-sum"><span class="mc-fold-text"><span class="mc-fold-label">Thinking about an Etsy shop?</span> <span class="mc-fold-count">Ranger&#x27;s Etsy Shop Starter Kit</span></span></summary>
 <section id="shop-guides" class="mf-kit">
   <div class="wrap">
     <p class="kicker mf-kicker">Make a little money from home</p>
@@ -1411,6 +1461,7 @@ a.mcb-print-link{text-align:left;justify-content:flex-start}
     </div>
   </div>
 </section>
+</details>
 
 <section id="grocery-dinner" class="mf-kit" aria-labelledby="grocery-dinner-title">
   <div class="wrap">
@@ -1431,6 +1482,8 @@ a.mcb-print-link{text-align:left;justify-content:flex-start}
   </div>
 </section>
 
+<details class="mc-fold" open>
+<summary class="mc-fold-sum"><span class="mc-fold-text"><span class="mc-fold-label">Ranger&#x27;s fill-in kits</span> <span class="mc-fold-count">6 fillable PDF kits</span></span></summary>
 <section id="fill-in-kits" class="mc-band mc-kits" aria-labelledby="kits-title">
   <div class="wrap">
     <p class="kicker mf-kicker">New &middot; fillable PDF kits</p>
@@ -1504,6 +1557,7 @@ a.mcb-print-link{text-align:left;justify-content:flex-start}
     </div>
   </div>
 </section>
+</details>
 
 <section id="shop-proof" class="shop-proof" aria-labelledby="shop-proof-title">
   <div class="wrap">
@@ -1626,5 +1680,40 @@ a.mcb-print-link{text-align:left;justify-content:flex-start}
 <script src="/assets/mc-track.js" defer></script>
 <script src="/assets/copy-prompt.js" defer></script>
 <script data-goatcounter="https://fieldguidetobots.goatcounter.com/count" async src="//gc.zgo.at/count.js"></script>
+<script id="mc-mobile-trim-js">
+(function(){
+  var folds=[].slice.call(document.querySelectorAll('details.mc-fold'));
+  if(!folds.length) return;
+  var mq=window.matchMedia('(min-width: 760px)');
+  function foldFor(el){ if(!el) return null; if(el.matches && el.matches('details.mc-fold')) return el; var f=el.closest('details.mc-fold'); if(f) return f; var inner=el.querySelector && el.querySelector('details.mc-fold'); return inner||null; }
+  function openHash(){
+    var id=decodeURIComponent((location.hash||'').slice(1)); if(!id) return;
+    var el=document.getElementById(id); if(!el) return;
+    var f=foldFor(el); var opened=false;
+    while(f){ if(!f.open){f.open=true; opened=true;} f=f.parentElement && f.parentElement.closest('details.mc-fold'); }
+    var d=el.closest('details'); while(d){ d.open=true; d=d.parentElement && d.parentElement.closest('details'); }
+    if(opened || !mq.matches){ setTimeout(function(){ el.scrollIntoView(); },30); }
+  }
+  function apply(){
+    folds.forEach(function(d){ d.open = mq.matches ? true : false; });
+    if(mq.matches){ folds.forEach(function(d){ d.open=true; }); }
+    openHash();
+  }
+  folds.forEach(function(d){
+    d.addEventListener('toggle', function(){ if(mq.matches && !d.open) d.open=true; });
+  });
+  apply();
+  if(mq.addEventListener) mq.addEventListener('change', apply); else if(mq.addListener) mq.addListener(apply);
+  window.addEventListener('hashchange', openHash);
+  document.addEventListener('click', function(e){
+    var a=e.target.closest && e.target.closest('a[href*="#"]'); if(!a) return;
+    var h=a.getAttribute('href')||''; var i=h.indexOf('#'); if(i<0) return;
+    var path=h.slice(0,i); if(path && path!==location.pathname && !(location.pathname==='/' && path==='/')) return;
+    var id=h.slice(i+1); if(!id) return;
+    setTimeout(function(){ var el=document.getElementById(id); if(!el) return; var f=foldFor(el); if(f && !f.open){ f.open=true; el.scrollIntoView(); } var dd=el.closest('details'); if(dd && !dd.open){ dd.open=true; } },0);
+  }, true);
+  window.addEventListener('beforeprint', function(){ folds.forEach(function(d){ d.open=true; }); });
+})();
+</script>
 </body>
 </html>
