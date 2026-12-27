@@ -328,6 +328,36 @@ input:focus,select:focus,textarea:focus{outline:3px solid var(--orange);outline-
 @media print{.vb-pill input:checked+span{background:#fff;color:#1F2E4A}}
 </style>
 <link rel="stylesheet" href="/css/site-nav.css">
+<style id="mc-buy-links">
+.mcb-section{padding:24px 0;background:#FBF6EC;scroll-margin-top:90px}
+.mcb-section h2{font-family:var(--serif);font-weight:900;color:#1F2E4A;font-size:clamp(24px,4vw,32px);line-height:1.15;text-align:center;margin:0 0 16px}
+.mcb-grid{display:grid;grid-template-columns:minmax(0,1fr);gap:14px;max-width:900px;margin:0 auto}
+.mcb-card{background:#F3E7CF;border:2px solid #1F2E4A;border-top:6px solid #D9A033;border-radius:18px;padding:18px;display:flex;flex-direction:column;align-items:center;text-align:center;min-width:0;color:#1F2E4A}
+.mcb-card h3{font-family:var(--serif);font-weight:900;color:#1F2E4A;font-size:22px;line-height:1.2;margin:0 0 8px;text-align:center}
+.mcb-card p{margin:0 0 14px;font-family:var(--sans);font-size:16px;line-height:1.45;color:#1F2E4A}
+a.mcb-btn{display:inline-flex;align-items:center;justify-content:center;box-sizing:border-box;min-height:48px;max-width:100%;padding:10px 20px;border-radius:999px;background:#B83A2E;border:3px solid #B83A2E;color:#fff;font-family:var(--sans);font-weight:800;font-size:17px;line-height:1.25;text-align:center;text-decoration:none}
+a.mcb-btn:hover{background:#962E24;border-color:#962E24;color:#fff}
+a.mcb-btn.mcb-navy{background:#1F2E4A;border-color:#1F2E4A;color:#FBF6EC}
+a.mcb-btn.mcb-navy:hover{background:#2E4268;border-color:#2E4268;color:#FBF6EC}
+a.mcb-btn.mcb-outline{background:#FBF6EC;color:#1F2E4A;border-color:#1F2E4A}
+a.mcb-btn.mcb-outline:hover{background:#fff;color:#1F2E4A}
+.mcb-card a.mcb-btn{width:100%;margin-top:auto}
+a.mcb-link{display:inline-flex;align-items:center;justify-content:center;min-height:44px;max-width:100%;color:#1F2E4A;font-weight:800;text-decoration:underline;text-underline-offset:3px;line-height:1.35;text-align:center}
+a.mcb-link:hover{color:#B83A2E}
+a.mcb-btn:focus-visible,a.mcb-link:focus-visible{outline:3px solid #1F2E4A;outline-offset:3px;box-shadow:0 0 0 2px #FBF6EC}
+.mcb-card a.mcb-link{margin-top:6px;font-size:16px}
+.mcb-preview{margin:8px 0 0;text-align:center}
+.mcb-after-prompt{display:flex;flex-wrap:wrap;align-items:center;justify-content:center;gap:10px;margin:16px 0;padding:14px;background:#F3E7CF;border:1px solid #E6D6B4;border-radius:14px;text-align:center}
+.mcb-after-prompt p{margin:0;flex:1 1 220px;font-size:16px;line-height:1.4;color:#1F2E4A}
+.mcb-secondary{max-width:900px;margin:16px auto 0;padding:12px 16px 0;border-top:2px solid #E6D6B4;text-align:center;font-size:16px;color:#1F2E4A}
+.mcb-print{margin:12px 0 0;padding-top:10px;border-top:1px solid #E6D6B4;font-size:16px;color:#1F2E4A;text-align:left}
+a.mcb-print-link{text-align:left;justify-content:flex-start}
+.mcb-hero-reset{margin:12px 0 0}
+.mcb-hero-reset a{background:#F3E7CF;border:2px solid #D9A033;border-radius:999px;padding:6px 16px;font-size:16px}
+@media(min-width:700px){.mcb-grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:20px}.mcb-card{padding:22px}}
+@media(max-width:699px){.mcb-after-prompt a.mcb-btn{width:100%;padding-left:10px;padding-right:10px;font-size:16px}}
+@media print{.mcb-section,.mcb-preview,.mcb-after-prompt,.mcb-secondary,.mcb-print,.mcb-hero-reset{display:none!important}}
+</style>
 </head>
 <body>
 <header class="top">
@@ -348,6 +378,7 @@ input:focus,select:focus,textarea:focus{outline:3px solid var(--orange);outline-
       <div class="pine" aria-hidden="true"><svg viewBox="0 0 18 22"><path d="M9 0C10 7 11 9 18 11C11 13 10 15 9 22C8 15 7 13 0 11C7 9 8 7 9 0Z"/></svg></div>
       <p class="promise">Zero magazines required.</p>
       <p class="sub">Fill in a few boxes and get a ready-to-paste AI prompt for your 2027 vision board, as a phone lock screen, a printable wall board, or a desktop wallpaper. Hosting friends? The invite generator writes the group-chat text for you. Grab the free 1-page Goal Worksheet, or get the whole night planned with <a href="#party-kit">The 2027 AI Vision Board &amp; Party Kit ($9)</a>.</p>
+      <p class="mcb-preview"><a class="mcb-link" href="#party-kit">Preview the $9 kit</a></p>
       <nav class="jump" aria-label="Jump to a section">
         <a href="#prompt-builder"><b>1</b>Prompt builder</a>
         <a href="#invite-generator"><b>2</b>Party invite</a>
@@ -422,6 +453,10 @@ input:focus,select:focus,textarea:focus{outline:3px solid var(--orange);outline-
 
           <p class="stat-label" id="vb-lbl">Your prompt</p>
           <pre class="prompt-out" id="vb-out" aria-labelledby="vb-lbl" aria-live="polite"></pre>
+          <div class="mcb-after-prompt">
+            <p>Want more prompts and party printables?</p>
+            <a class="mcb-btn mcb-navy" href="https://traciwithani.gumroad.com/l/oyppu" target="_blank" rel="noopener">Get the $9 Vision Board Kit</a>
+          </div>
           <p class="actions"><button type="button" class="btn btn-orange copy-btn" data-out="vb-out" data-label="Copy Prompt">Copy Prompt</button></p>
           <p class="field-hint">Works in ChatGPT, Grok, Gemini, Midjourney, or Canva. If the picture comes out too busy, reply: &ldquo;Make it calmer and leave the top third simple.&rdquo;</p>
         </form>
@@ -499,6 +534,7 @@ input:focus,select:focus,textarea:focus{outline:3px solid var(--orange);outline-
           <p class="dl-note">Instant ZIP download · print at home or use it on a tablet</p>
         </div>
       </div>
+      <p class="mcb-secondary">More for 2027: <a class="mcb-link" href="https://traciwithani.gumroad.com/l/qnvmkg" target="_blank" rel="noopener">3-Book Tech Sanity Bundle ($17)</a></p>
     </div>
   </section>
 
