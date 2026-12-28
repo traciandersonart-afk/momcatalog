@@ -712,7 +712,7 @@ a.mcb-print-link{text-align:left;justify-content:flex-start}
       var dump = val(c, "dump") || "[everything swirling in your head]";
       var energy = val(c, "energy");
       var time = val(c, "time");
-      return "I'm feeling overwhelmed and need help sorting my to-do list.\n\nHere's what's swirling in my head: " + sentence(dump) + "\nMy energy right now: " + energy + ".\nTime I have: " + time + ".\n\nPlease:\n1. Sort these into: do now, do later, and can wait or let go.\n2. Pick the one tiny next step I should start with, and break it into steps of 10 minutes or less.\n3. Give me a " + time + " plan that starts with that one step.\n\nBe gentle and keep it short. I don't need a perfect plan, just a place to start.";
+      return "I'm feeling overwhelmed and need help sorting my to-do list.\n\nHere's what's swirling in my head: " + sentence(dump) + "\nMy energy right now: " + energy + ".\nTime I have: " + time + ".\n\nPlease:\n1. Sort these into: do now, do later, and can wait or let go.\n2. Pick the one tiny next step I should start with, and break it into steps of 10 minutes or less.\n3. Give me a " + time + "-minute plan that starts with that one step.\n\nBe gentle and keep it short. I don't need a perfect plan, just a place to start.";
     },
     "homeschool-rhythm": function (c) {
       var kids = val(c, "kids") || "[who's learning at home or doing homework]";
