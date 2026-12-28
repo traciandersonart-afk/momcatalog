@@ -20,16 +20,16 @@
 <link rel="icon" type="image/png" sizes="512x512" href="/assets/favicon-512.png">
 <link rel="apple-touch-icon" sizes="180x180" href="/assets/apple-touch-icon-180.png">
 <style>
-@font-face{font-family:"Fraunces FGB";src:url(assets/fonts/Fraunces-Display.ttf) format("truetype");font-weight:900;font-display:swap}
+@font-face{font-family:"Arvo";src:url(assets/fonts/Arvo-Bold.ttf) format("truetype");font-weight:700;font-display:swap}
 @font-face{font-family:"Nunito FGB";src:url(assets/fonts/Nunito-Regular.ttf) format("truetype");font-weight:400;font-display:swap}
 @font-face{font-family:"Nunito FGB";src:url(assets/fonts/Nunito-ExtraBold.ttf) format("truetype");font-weight:800;font-display:swap}
-:root{--green:#1F2E4A;--orange:#B83A2E;--cream:#FBF6EC;--ink:#1F2E4A;--muted:#55607A;--serif:"Fraunces FGB",Georgia,"Times New Roman",serif;--sans:"Nunito FGB","Segoe UI",system-ui,sans-serif}
+:root{--green:#1D2D44;--orange:#C0392B;--cream:#FAF4E8;--ink:#1D2D44;--muted:#55607A;--serif:"Arvo",Georgia,"Times New Roman",serif;--sans:"Nunito FGB","Segoe UI",system-ui,sans-serif}
 *{box-sizing:border-box}
-body{margin:0;min-height:100vh;background:#FBF6EC;color:var(--ink);font-family:var(--sans);font-size:18px;line-height:1.55;display:flex;flex-direction:column}
+body{margin:0;min-height:100vh;background:#FAF4E8;color:var(--ink);font-family:var(--sans);font-size:18px;line-height:1.55;display:flex;flex-direction:column}
 .top{background:var(--green);color:var(--cream)}
 .wrap{max-width:640px;margin:0 auto;padding:0 20px}
 .top .wrap{max-width:1100px;display:flex;align-items:center;justify-content:space-between;height:60px;gap:12px}
-.brand{display:flex;align-items:center;gap:10px;color:var(--cream);text-decoration:none;font-family:var(--serif);font-weight:900;font-size:19px}
+.brand{display:flex;align-items:center;gap:10px;color:var(--cream);text-decoration:none;font-family:var(--serif);font-weight:700;font-size:19px}
 .brand img{width:38px;height:38px;border-radius:50%;background:var(--cream)}
 .socials{display:flex;flex-wrap:wrap;justify-content:center;align-items:center;gap:10px;margin:0 0 14px}
 .socials a{display:inline-flex;align-items:center;justify-content:center;width:42px;height:42px;border-radius:50%;border:2px solid rgba(254,247,229,.4);color:var(--cream);text-decoration:none}
@@ -39,7 +39,7 @@ body{margin:0;min-height:100vh;background:#FBF6EC;color:var(--ink);font-family:v
 .top .socials a{width:34px;height:34px}
 @media (max-width:520px){.top .socials{display:none}}
 main{flex:1;display:flex;align-items:center;padding:56px 0;text-align:center}
-h1{font-family:var(--serif);font-weight:900;color:var(--green);font-size:clamp(32px,7vw,48px);line-height:1.1;margin:16px 0 12px}
+h1{font-family:var(--serif);font-weight:700;color:var(--green);font-size:clamp(32px,7vw,48px);line-height:1.1;margin:16px 0 12px}
 p{color:var(--muted);margin:0 0 24px}
 .badge{width:140px;height:140px;margin:0 auto}
 .btn{display:inline-flex;align-items:center;justify-content:center;min-height:52px;padding:12px 22px;border-radius:999px;font-weight:800;font-size:17px;text-decoration:none;background:var(--orange);border:3px solid var(--orange);color:#fff}

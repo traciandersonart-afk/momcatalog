@@ -9,38 +9,38 @@
 .newhere h2,.inside-block h2{text-align:left;font-size:clamp(26px,4vw,34px);margin:0 0 10px}
 .newhere p{margin:0 0 12px}
 .free-path{margin:14px 0 0;font-size:17px}
-span.chat-badge{display:block;margin:10px 0 12px;padding:6px 10px;border-radius:12px;background:var(--sage,#F3E7CF);color:var(--green,#1F2E4A);font-weight:800;font-size:14px;letter-spacing:0;text-transform:none;line-height:1.35;max-width:100%;box-sizing:border-box;overflow-wrap:break-word}
+span.chat-badge{display:block;margin:10px 0 12px;padding:6px 10px;border-radius:12px;background:var(--sage,#F2E5CC);color:var(--green,#1D2D44);font-weight:800;font-size:14px;letter-spacing:0;text-transform:none;line-height:1.35;max-width:100%;box-sizing:border-box;overflow-wrap:break-word}
 .compare-scroll{overflow-x:auto;margin-top:18px;-webkit-overflow-scrolling:touch}
 .compare-table{width:100%;min-width:640px;border-collapse:collapse;background:#fff;border:2px solid var(--line,#E6D6B4);font-size:16px;line-height:1.45}
 .compare-table caption{caption-side:bottom;text-align:left;padding:10px 2px 0;color:var(--muted,#55607A);font-size:14px}
 .compare-table th,.compare-table td{text-align:left;vertical-align:top;padding:12px 14px;border-bottom:1px solid var(--line,#E6D6B4);hyphens:manual}
-.compare-table thead th{background:var(--green,#1F2E4A);color:var(--cream,#FBF6EC);font-size:16px}
-.compare-table tbody th{width:22%;color:var(--green,#1F2E4A);font-weight:800}
+.compare-table thead th{background:var(--green,#1D2D44);color:var(--cream,#FAF4E8);font-size:16px}
+.compare-table tbody th{width:22%;color:var(--green,#1D2D44);font-weight:800}
 .compare-table tr:last-child th,.compare-table tr:last-child td{border-bottom:0}
 .compare-wrap .btn{margin-top:18px}
 .inside{margin:8px 0 0;padding-left:1.2em;max-width:760px}
 .inside li{margin:0 0 8px}
 .inside-block .lede{text-align:left;margin-left:0}
-.peek{background:var(--sage,#F3E7CF);border-top:2px solid var(--line,#E6D6B4);border-bottom:2px solid var(--line,#E6D6B4)}
+.peek{background:var(--sage,#F2E5CC);border-top:2px solid var(--line,#E6D6B4);border-bottom:2px solid var(--line,#E6D6B4)}
 .peek h2,.peek .lede{text-align:center}
 .peek .lede{max-width:640px;margin-left:auto;margin-right:auto}
 .peek-grid{display:grid;gap:14px;margin-top:18px}
 @media (min-width:700px){.peek-grid{grid-template-columns:repeat(3,1fr);align-items:start}}
-.peek-open{display:block;width:100%;max-width:100%;margin:0;padding:0;border:2px solid var(--line,#E6D6B4);border-radius:16px;background:#fff;cursor:zoom-in;overflow:hidden;box-shadow:0 8px 18px rgba(31,46,74,.08)}
+.peek-open{display:block;width:100%;max-width:100%;margin:0;padding:0;border:2px solid var(--line,#E6D6B4);border-radius:16px;background:#fff;cursor:zoom-in;overflow:hidden;box-shadow:0 8px 18px rgba(29,45,68,.08)}
 .peek-open img{display:block;width:100%;height:auto}
-.peek-open:focus-visible{outline:3px solid var(--orange,#B83A2E);outline-offset:3px}
-.peek-dialog{width:min(760px,calc(100vw - 28px));max-height:calc(100vh - 28px);margin:auto;border:none;border-radius:18px;padding:14px 14px 16px;background:#fff;box-shadow:0 0 0 4px var(--sage,#F3E7CF),0 18px 40px rgba(31,46,74,.28)}
-.peek-dialog::backdrop{background:rgba(31,46,74,.72)}
+.peek-open:focus-visible{outline:3px solid var(--orange,#C0392B);outline-offset:3px}
+.peek-dialog{width:min(760px,calc(100vw - 28px));max-height:calc(100vh - 28px);margin:auto;border:none;border-radius:18px;padding:14px 14px 16px;background:#fff;box-shadow:0 0 0 4px var(--sage,#F2E5CC),0 18px 40px rgba(29,45,68,.28)}
+.peek-dialog::backdrop{background:rgba(29,45,68,.72)}
 .peek-dialog img{display:block;width:100%;height:auto;max-height:calc(100vh - 120px);object-fit:contain;border-radius:12px;background:#fff}
-.peek-close{appearance:none;display:inline-flex;align-items:center;justify-content:center;margin:0 0 10px;min-height:44px;padding:8px 16px;border:2px solid var(--green,#1F2E4A);border-radius:999px;background:#fff;color:var(--green,#1F2E4A);font:800 16px/1 var(--sans,system-ui,sans-serif);cursor:pointer}
+.peek-close{appearance:none;display:inline-flex;align-items:center;justify-content:center;margin:0 0 10px;min-height:44px;padding:8px 16px;border:2px solid var(--green,#1D2D44);border-radius:999px;background:#fff;color:var(--green,#1D2D44);font:800 16px/1 var(--sans,system-ui,sans-serif);cursor:pointer}
 .faq{max-width:760px;margin:22px auto 0;display:grid;gap:12px;text-align:left}
 .faq details{background:#fff;border:2px solid var(--line,#E6D6B4);border-radius:14px;padding:4px 18px}
-.faq summary{cursor:pointer;font-family:var(--serif,Georgia,serif);font-weight:900;color:var(--green,#1F2E4A);font-size:22px;padding:14px 8px 14px 0;list-style:none}
+.faq summary{cursor:pointer;font-family:var(--serif,Georgia,serif);font-weight:700;color:var(--green,#1D2D44);font-size:22px;padding:14px 8px 14px 0;list-style:none}
 .faq summary::-webkit-details-marker{display:none}
-.faq summary:after{content:"+";float:right;color:var(--orange-text,#B83A2E);font-family:var(--sans,sans-serif);font-weight:800}
+.faq summary:after{content:"+";float:right;color:var(--orange-text,#C0392B);font-family:var(--sans,sans-serif);font-weight:800}
 .faq details[open] summary:after{content:"\2013"}
 .faq details p{margin:0 0 16px}
-.soon-line{font-weight:800;color:var(--orange-text,#B83A2E);margin:14px 0 0}
+.soon-line{font-weight:800;color:var(--orange-text,#C0392B);margin:14px 0 0}
 /* Seller flag: chat-support-yes|no and template-live|soon. Hidden lines stay in the HTML so one class flips the wording. */
 .if-chat-no{display:none}
 .chat-support-no .if-chat-no{display:revert}
@@ -76,13 +76,13 @@ span.chat-badge{display:block;margin:10px 0 12px;padding:6px 10px;border-radius:
 
 /* Guide category chips and sections (homepage + catalog). Life/family groups first; shop last, reached from the chip row. */
 .guide-cats{display:flex;flex-wrap:wrap;justify-content:center;gap:8px;margin:24px auto 4px;max-width:1080px;scroll-margin-top:128px}
-.guide-cats a{display:inline-flex;align-items:center;justify-content:center;min-height:44px;padding:8px 16px;border:2px solid var(--green,#1F2E4A);border-radius:999px;background:#fff;color:var(--green,#1F2E4A);text-decoration:none;font-weight:800;font-size:15px;line-height:1.15;box-sizing:border-box}
+.guide-cats a{display:inline-flex;align-items:center;justify-content:center;min-height:44px;padding:8px 16px;border:2px solid var(--green,#1D2D44);border-radius:999px;background:#fff;color:var(--green,#1D2D44);text-decoration:none;font-weight:800;font-size:15px;line-height:1.15;box-sizing:border-box}
 @media (max-width:430px){.guide-cats a{font-size:14px;padding:8px 12px}}
-.guide-cats a:hover,.guide-cats a:focus-visible{background:var(--sage,#F3E7CF);outline:2px solid var(--green,#1F2E4A);outline-offset:2px}
+.guide-cats a:hover,.guide-cats a:focus-visible{background:var(--sage,#F2E5CC);outline:2px solid var(--green,#1D2D44);outline-offset:2px}
 #guides-grid,.guide-catalog{display:block;margin-top:4px;scroll-margin-top:128px}
 .guide-section{margin:36px 0 8px;text-align:center;min-width:0;scroll-margin-top:128px}
 .guide-section:first-of-type{margin-top:16px}
-.guide-section h3{font-size:clamp(24px,4.2vw,32px);margin:0;text-align:center;color:var(--green,#1F2E4A)}
+.guide-section h3{font-size:clamp(24px,4.2vw,32px);margin:0;text-align:center;color:var(--green,#1D2D44)}
 .guide-section .cat-line{margin:10px auto 0;max-width:640px;color:var(--muted,#55607A);font-size:17px;line-height:1.45;text-align:center}
 .guide-section .guides,.guide-section .cards{margin-top:18px}
 @media (min-width:821px){
@@ -91,14 +91,14 @@ span.chat-badge{display:block;margin:10px 0 12px;padding:6px 10px;border-radius:
 
 
 /* Guide-page buy reason (approved Dec 5 pitch) */
-.buy-reason{max-width:680px;margin:16px auto 0;font-size:17px;line-height:1.45;color:var(--ink,#1F2E4A);text-align:center}
+.buy-reason{max-width:680px;margin:16px auto 0;font-size:17px;line-height:1.45;color:var(--ink,#1D2D44);text-align:center}
 .hero .buy-reason{max-width:680px}
 /* Related free how-tos (guide pages) */
-.howtos{background:#FBF6EC;padding:40px 0}
+.howtos{background:#FAF4E8;padding:40px 0}
 .howtos h2{font-size:clamp(26px,4.6vw,34px);margin:0 0 6px}
 .howtos .lede{margin:6px 0 16px;color:var(--muted,#55607A)}
 .howto-list{list-style:none;padding:0;margin:0;display:grid;gap:10px;max-width:760px}
-.howto-list a{display:block;background:#fff;border:2px solid var(--line,#E6D6B4);border-radius:12px;padding:12px 16px;text-decoration:none;font-weight:800;color:var(--green,#1F2E4A);min-height:44px}
-.howto-list a:hover,.howto-list a:focus-visible{border-color:var(--green,#1F2E4A);outline:none}
-.howto-list a span{display:block;font-weight:700;font-size:13px;color:var(--orange-text,#B83A2E);letter-spacing:.08em;text-transform:uppercase;margin-bottom:2px}
+.howto-list a{display:block;background:#fff;border:2px solid var(--line,#E6D6B4);border-radius:12px;padding:12px 16px;text-decoration:none;font-weight:800;color:var(--green,#1D2D44);min-height:44px}
+.howto-list a:hover,.howto-list a:focus-visible{border-color:var(--green,#1D2D44);outline:none}
+.howto-list a span{display:block;font-weight:700;font-size:13px;color:var(--orange-text,#C0392B);letter-spacing:.08em;text-transform:uppercase;margin-bottom:2px}
 @media print{.howtos{display:none}}
