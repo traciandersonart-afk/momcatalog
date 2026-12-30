@@ -76,6 +76,7 @@
     "zjyez": ["Ranger's Family Debt & Budget Reset Kit", 12],
     "zwenga": ["Ranger's Overwhelmed Brain Task-Breaker Kit", 12]
   };
+  window.__mcInviteOnly = !!(document.currentScript && document.currentScript.hasAttribute("data-mc-invite-only"));
   var path = location.pathname.replace(/index\.html$/, "");
 
   function send(name, params) {
@@ -147,6 +148,27 @@
     return "other";
   }
   function trackLink(a) {
+    if (a.closest(".mc-invite")) {
+      var inviteParams = {
+        source_page: location.pathname,
+        cta_placement: placement(a),
+        link_url: a.href,
+        transport_type: "beacon"
+      };
+      if (typeof window.gtag !== "function" && window.__mcInviteOnly) {
+        // Private fill-in forms load analytics only if the visitor clicks this invite.
+        window.dataLayer = window.dataLayer || [];
+        window.gtag = function () { window.dataLayer.push(arguments); };
+        window.gtag("js", new Date());
+        window.gtag("config", "G-WKC1BT4HDM", {send_page_view: false});
+        var inviteTag = document.createElement("script");
+        inviteTag.async = true;
+        inviteTag.src = "https://www.googletagmanager.com/gtag/js?id=G-WKC1BT4HDM";
+        document.head.appendChild(inviteTag);
+      }
+      send("invite_click", inviteParams);
+      return;
+    }
     var url;
     try { url = new URL(a.getAttribute("href"), location.href); } catch (e) { return; }
     if (url.protocol !== "http:" && url.protocol !== "https:") return;
@@ -281,7 +303,7 @@
   }
 
   try {
-    if (navigator.clipboard && typeof navigator.clipboard.writeText === "function") {
+    if (!window.__mcInviteOnly && navigator.clipboard && typeof navigator.clipboard.writeText === "function") {
       var clipboard=navigator.clipboard;
       var originalWrite=clipboard.writeText;
       clipboard.writeText=function () {
@@ -295,7 +317,7 @@
     }
   } catch (e) {}
   try {
-    if (typeof document.execCommand === "function") {
+    if (!window.__mcInviteOnly && typeof document.execCommand === "function") {
       var originalExec=document.execCommand;
       document.execCommand=function (command) {
         var info=String(command).toLowerCase()==="copy" ? active() : null;
@@ -325,6 +347,11 @@
       if (e.type === "auxclick" && e.button !== 1) return;
       var t=element(e);
       if (!t) return;
+      if (window.__mcInviteOnly) {
+        var inviteLink = t.closest(".mc-invite a[href]");
+        if (inviteLink) trackLink(inviteLink);
+        return;
+      }
       if (e.type === "click") trackOptinSubmit(t);
       var a=t.closest("a[href]");
       if (a) { trackLink(a); return; }

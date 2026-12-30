@@ -239,7 +239,7 @@ input:focus,select:focus,textarea:focus{outline:3px solid var(--orange);outline-
   ]
 }
 </script>
-<link rel="stylesheet" href="/css/site-nav.css">
+<link rel="stylesheet" href="/css/site-nav.css?v=invite-20261229">
 <style id="mc-footer-touch">@media (max-width:768px){footer .links{gap:0 22px}footer .links a{display:inline-flex;align-items:center;justify-content:center;min-height:44px;min-width:44px;box-sizing:border-box}}</style>
 </head>
 <body>
@@ -278,6 +278,21 @@ input:focus,select:focus,textarea:focus{outline:3px solid var(--orange);outline-
       <p style="margin-top:22px">Want all 10 prompts in a PDF? <a href="/start-ai/">Get the free guide</a> — enter your email on Gumroad, and $0 is fine.</p>
     </div>
   </section>
+<!-- mc-invite:start -->
+<section class="mc-invite" aria-labelledby="mc-invite-title" data-cta-placement="invite_card">
+  <div class="mc-invite__card">
+    <img class="mc-invite__mascot" src="/assets/mc-ranger-badge.png" alt="" width="72" height="72" loading="lazy" decoding="async">
+    <div class="mc-invite__content">
+      <h2 class="mc-invite__title" id="mc-invite-title">Get your own bot</h2>
+      <p class="mc-invite__text">I run my whole business with bots. Yes, really. Want your own? Here's my invite link.</p>
+    </div>
+    <div class="mc-invite__action">
+      <a class="mc-invite__button" href="https://grok.com/refer/bot?code=9T28KA2QJRRZ" rel="noopener sponsored" target="_blank">Grab my invite link</a>
+      <p class="mc-invite__note">(This is my referral link.)</p>
+    </div>
+  </div>
+</section>
+<!-- mc-invite:end -->
   <section class="freeband">
     <div class="wrap"><aside class="freecard" id="free-prompts">
         <div>
@@ -327,7 +342,7 @@ input:focus,select:focus,textarea:focus{outline:3px solid var(--orange);outline-
   </div>
 </footer>
 <script src="/assets/share.js" defer></script>
-<script src="/assets/mc-track.js" defer></script>
+<script src="/assets/mc-track.js?v=invite-20261229" defer></script>
 <script>window.PROMPT_TEMPLATES = [{"id": "meal-plan", "name": "Weekly meal plan and grocery list", "fields": [{"id": "people", "label": "Household size", "placeholder": "4"}, {"id": "rules", "label": "Food rules, allergies, likes", "placeholder": "no shellfish, kids like pasta, one vegetarian night"}, {"id": "minutes", "label": "Max prep time (minutes)", "placeholder": "30"}, {"id": "budget", "label": "Weekly food budget", "placeholder": "120"}, {"id": "store", "label": "Store", "placeholder": "the usual grocery store"}, {"id": "have", "label": "What you already have", "placeholder": "rice, eggs, a bag of spinach"}], "template": "Plan 5 weeknight dinners for a household of {people}, with these food rules: {rules}. Keep prep under {minutes} minutes. Weekly food budget is about ${budget}. Include one leftovers night. Then make one grocery list for {store}, grouped by produce, meat, dairy, pantry, and frozen, and skip what I already have: {have}."}, {"id": "brain-dump", "name": "ADHD brain dump sorter", "fields": [{"id": "dump", "label": "What's on your mind (or leave a blank to fill later)", "placeholder": "emails I haven't answered, the laundry, dentist, grocery run, that form from school…", "multiline": true}], "template": "Brain dump time. I'll type everything on my mind. When I say “done,” sort it into NOW (max 3, most important first), LATER (with a suggested day), and LET IT GO (with one line why). Then give me one tiny first step for the top NOW item, something I can start in two minutes. No guilt, no lectures.\n\n{dump}\n\ndone"}, {"id": "morning-brief", "name": "Morning brief", "fields": [{"id": "fixed", "label": "Fixed things today", "placeholder": "work 9–3, pickup at 4"}, {"id": "notes", "label": "What's already on your mind", "placeholder": "need to return a package, pay the electric bill, write a listing"}], "template": "Write my morning brief in under 150 words. Fixed things today: {fixed}. Also on my mind: {notes}. Give me a top 3 (the money or time-sensitive one first) and the very first tiny step for item 1. Keep it calm and easy to scan."}, {"id": "bills-check", "name": "Bills and renewals check", "fields": [{"id": "bills", "label": "Bills and subscriptions you know about", "placeholder": "rent $1200 on the 1st, phone $85 on the 15th, streaming $15.99 monthly", "multiline": true}, {"id": "window", "label": "Which days to look at", "placeholder": "the next 7 days"}], "template": "Do a bills and renewals check for {window}. Here is what I already know (names and amounts only, no account numbers):\n{bills}\nList what's due, what's on autopay, and any renewal that might sneak up. Do not pay, cancel, or contact anyone. I'll handle every payment myself."}, {"id": "week-ahead", "name": "Sunday week-ahead reset", "fields": [{"id": "people", "label": "Who's in the week", "placeholder": "me, Sam, two kids"}, {"id": "events", "label": "Known events, work, or school notes", "placeholder": "soccer Thursday 5:30, teacher conference Friday, grocery shop Saturday", "multiline": true}], "template": "Help me do a Sunday week-ahead reset for {people}. Known events:\n{events}\nGive me one easy-to-scan look at the week: who, where, and leave-by times if I gave them. Then list the top 3 to handle before Wednesday. Draft only."}, {"id": "listing-kit", "name": "Etsy listing kit", "fields": [{"id": "product", "label": "Product", "placeholder": "handmade ceramic mug, 12 oz, speckled glaze"}, {"id": "style", "label": "Style in 3 words", "placeholder": "rustic, warm, simple"}, {"id": "who", "label": "Who it's for", "placeholder": "coffee drinkers who like handmade kitchenware"}, {"id": "details", "label": "Materials, size, or other details", "placeholder": "12 oz, food-safe glaze, dishwasher safe"}], "template": "Write a listing kit for {product}: one title of 140 characters or fewer, exactly 13 tags (each 20 characters or fewer, no duplicates), and a plain-language description of 150–200 words. Style in 3 words: {style}. Who it's for: {who}. Materials or size: {details}. I will paste and post it myself."}, {"id": "dopamine", "name": "Dopamine menu", "fields": [{"id": "helps", "label": "Things that already help", "placeholder": "a short walk, a snack, one episode of a favorite show, texting a friend"}], "template": "Help me build a dopamine menu I can actually use on a low-energy day. Ask me for ideas if I get stuck. Sort my list into: 2 minutes or less, about 10 minutes, when I have more time, out of the house, and with other people. Keep the language kind and specific. Here's what already helps me: {helps}."}];</script>
 
 <script>

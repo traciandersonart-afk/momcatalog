@@ -1,3 +1,4 @@
+@import url("/css/invite-card.css?v=20261229");
 /* Shared site header, mobile menu, and topic buttons. Loaded last so it can override older header CSS. */
 .top{background:var(--green,#1D2D44);color:var(--cream,#FAF4E8);position:sticky;top:0;z-index:20}
 .top .wrap{
