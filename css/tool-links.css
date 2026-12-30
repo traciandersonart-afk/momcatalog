@@ -1,0 +1,22 @@
+/* Shared internal links between Mom Catalog tools and articles */
+main .mc-links{padding:36px 0;margin:0;background:#FAF4E8;color:#1D2D44;font-family:"Nunito FGB","Nunito",sans-serif;text-align:left;box-sizing:border-box}
+.mc-links__inner{max-width:1080px;margin:0 auto;padding:0 20px;box-sizing:border-box}
+main .mc-links h2{font-family:Arvo,Georgia,serif;font-style:normal;font-weight:700;font-size:clamp(27px,5vw,36px);line-height:1.15;color:#1D2D44;text-align:left;margin:0 0 18px}
+main .mc-links ul{display:grid;grid-template-columns:minmax(0,1fr);gap:14px;list-style:none;padding:0;margin:0}
+main .mc-links li{margin:0;padding:0;min-width:0;display:flex}
+main .mc-links a.mc-links__card{display:flex;flex-direction:column;gap:8px;width:100%;box-sizing:border-box;padding:18px 20px;background:#F2E5CC;border:2px solid #2F6F73;border-radius:14px;color:#1D2D44;text-decoration:none;font-style:normal;overflow-wrap:anywhere}
+main .mc-links a.mc-links__card:hover,main .mc-links a.mc-links__card:focus-visible{border-color:#1D2D44;background:#fff}
+main .mc-links .mc-links__name{font-family:Arvo,Georgia,serif;font-size:21px;font-weight:700;line-height:1.25;color:#1D2D44;text-decoration:underline;text-decoration-color:#2F6F73;text-underline-offset:3px}
+main .mc-links .mc-links__benefit{font-size:16px;line-height:1.45;color:#1D2D44}
+main .mc-links p{margin:18px 0 0;font-size:16px}
+.mc-links p a{color:#1D2D44;font-weight:700}
+main aside.mc-trytool{background:#F2E5CC;border-left:5px solid #C0392B;border-radius:12px;padding:16px 18px;margin:22px 0;color:#1D2D44;text-align:left;box-sizing:border-box;max-width:100%;font-family:"Nunito FGB","Nunito",sans-serif}
+main aside.mc-trytool p.mc-trytool__title{font-family:Arvo,Georgia,serif;font-size:21px;font-weight:700;line-height:1.2;margin:0 0 8px;color:#1D2D44;font-style:normal}
+main aside.mc-trytool ul{list-style:none;margin:0;padding:0;display:grid;gap:10px}
+main aside.mc-trytool li{margin:0;padding:0;line-height:1.4;font-size:16px}
+main aside.mc-trytool a{display:inline-block;color:#C0392B;font-weight:800;text-decoration:underline;text-underline-offset:3px;padding:3px 0;overflow-wrap:anywhere}
+main aside.mc-trytool span{display:block;color:#1D2D44}
+.mc-links a:focus-visible,.mc-trytool a:focus-visible{outline:3px solid #1D2D44;outline-offset:3px}
+@media(min-width:650px){main .mc-links ul{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(min-width:960px){main .mc-links ul{grid-template-columns:repeat(4,minmax(0,1fr))}}
+@media print{main .mc-links,main aside.mc-trytool{display:none!important}}
