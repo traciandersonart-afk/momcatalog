@@ -226,7 +226,7 @@ input:focus,select:focus,textarea:focus{outline:3px solid var(--orange);outline-
 .mc-pocket-promo a{display:inline-flex;align-items:center;justify-content:center;min-height:48px;padding:10px 22px;border-radius:999px;background:#E66455;color:#fff;text-decoration:none;font-weight:800;border:2px solid #E66455}
 @media(max-width:520px){.mc-pocket-promo__inner{padding:20px;gap:12px}.mc-pocket-promo img{display:none}.mc-pocket-promo a{width:100%;box-sizing:border-box}}
 </style>
-<link rel="stylesheet" href="/css/doodle.css?v=2">
+<link rel="stylesheet" href="/css/doodle.css?v=3">
 </head>
 <body>
 <header class="top">
@@ -252,8 +252,8 @@ input:focus,select:focus,textarea:focus{outline:3px solid var(--orange);outline-
     </div>
   </section>
   <!-- mc-pocket-promo:start -->
-<section class="mc-pocket-promo" aria-labelledby="mc-pocket-promo-title"><div class="mc-pocket-promo__inner">
-<img src="/assets/doodles/mom-point.png" alt="Mom pointing" width="110" height="140" loading="lazy">
+<section class="mc-pocket-promo dd-pocket-scene" aria-labelledby="mc-pocket-promo-title"><div class="mc-pocket-promo__inner">
+<div class="dd-scene dd-scene-pocket"><picture><source srcset="/assets/doodles/scenes/s-05-pocket-mom-park.webp" type="image/webp"><img src="/assets/doodles/scenes/s-05-pocket-mom-park.png" alt="Mom checking Pocket Mom on her phone while Ranger sits beside her on a park bench" width="1126" height="825" loading="lazy" decoding="async"></picture></div>
 <div class="mc-pocket-promo__text"><p class="mc-pocket-kicker">Free · No account</p>
 <h2 id="mc-pocket-promo-title">Take The Mom Catalog with you</h2>
 <p>Pocket Mom by The Mom Catalog keeps gift ideas, birthdays, kids' sizes and sitter details on your phone. Add it to your home screen. It works offline, and everything you save stays on your device.</p>
@@ -264,7 +264,7 @@ input:focus,select:focus,textarea:focus{outline:3px solid var(--orange);outline-
     <div class="wrap">
       <div class="cards">
       <a class="card dd-closet-tool" href="/closet-amnesia/">
-        <picture><source srcset="/assets/doodles/mom-closet.webp" type="image/webp"><img class="dd-closet-thumb" src="/assets/doodles/mom-closet.png" alt="Mom holding up clothes from her closet" width="557" height="600" loading="lazy"></picture>
+        <div class="dd-scene dd-scene-toolcard"><picture><source srcset="/assets/doodles/scenes/s-04-closet.webp" type="image/webp"><img src="/assets/doodles/scenes/s-04-closet.png" alt="Mom and her friend laughing as they pull outfits from a full closet" width="1197" height="842" loading="lazy" decoding="async"></picture></div>
         <div class="body">
           <span class="for">New · Coming soon</span>
           <h3>Closet Amnesia&#8482;</h3>
@@ -279,6 +279,7 @@ input:focus,select:focus,textarea:focus{outline:3px solid var(--orange);outline-
           <p>Get three movie or show ideas for family night or date night.</p>
         </div>
       </a>
+      <div class="dd-scene-group"><div class="dd-scene-group-copy"><p class="kicker">Kids &amp; family</p><h2>Kids and family tools</h2><p>Chores, mornings, snacks, outings. The usual circus.</p><div class="dd-scene-links"><a href="/tools/chore-chart-maker/">Chore chart maker</a><a href="/tools/kids-allowance-calculator/">Kids allowance calculator</a><a href="/tools/morning-routine-chart/">Morning routine chart</a></div></div><div class="dd-scene "><picture><source srcset="/assets/doodles/scenes/s-02-chore-chart-victory.webp" type="image/webp"><img src="/assets/doodles/scenes/s-02-chore-chart-victory.png" alt="Mom pointing to a completed chore chart while two kids and Ranger finish their chores" width="1200" height="818" loading="lazy" decoding="async"></picture></div></div>
       <a class="card" href="/tools/kids-size-card/">
         <div class="body">
           <span class="for">New free tool</span>
@@ -315,7 +316,8 @@ input:focus,select:focus,textarea:focus{outline:3px solid var(--orange);outline-
         </div>
       </a>
 
-            <a class="card" href="/tools/weekly-meal-planner/">
+            <div class="dd-scene-group"><div class="dd-scene-group-copy"><p class="kicker">Food &amp; meals</p><h2>Dinner, figured out</h2><p>Plan the week or see what the fridge has to offer.</p><div class="dd-scene-links"><a href="/tools/weekly-meal-planner/">Weekly meal planner</a><a href="/fridge-to-dinner/">Fridge-to-dinner</a><a href="/tools/ai-grocery-list-generator/">Grocery list generator</a></div></div><div class="dd-scene "><picture><source srcset="/assets/doodles/scenes/s-01-fridge-rescue.webp" type="image/webp"><img src="/assets/doodles/scenes/s-01-fridge-rescue.png" alt="Mom opening a full refrigerator while Ranger holds up a steaming pot" width="1163" height="695" loading="lazy" decoding="async"></picture></div></div>
+      <a class="card" href="/tools/weekly-meal-planner/">
         <div class="body">
           <span class="for">New free tool</span>
           <h3>Weekly meal planner</h3>
