@@ -1,5 +1,5 @@
 /* Only public app files are cached here. Personal data stays in local storage. */
-const CACHE="momcatalog-pocket-v3";
+const CACHE="momcatalog-pocket-v4";
 const ASSETS=[
   "/pocket/",
   "/pocket/pocket.css",
@@ -9,6 +9,12 @@ const ASSETS=[
   "/pocket/fonts/Arvo-700.woff2",
   "/pocket/fonts/Nunito.woff2",
   "/pocket/ranger.webp",
+  "/pocket/mom-phone.webp",
+  "/pocket/mom-wave.webp",
+  "/pocket/fonts/Poppins-Regular.woff",
+  "/pocket/fonts/Poppins-Medium.woff",
+  "/pocket/fonts/Poppins-SemiBold.woff",
+  "/pocket/fonts/Poppins-Bold.woff",
   "/pocket/icon-192.png",
   "/pocket/icon-512.png",
   "/pocket/icon-maskable-512.png",

@@ -14,7 +14,7 @@
 <title>Etsy title and tag checker · The Mom Catalog</title>
 <meta name="description" content="Free Etsy title and tag checker: 140-character titles, 13 tags, 20-character tag limit, with live counts. Catch long tags and repeats before you paste.">
 <meta name="author" content="Traci Anderson">
-<meta name="theme-color" content="#1D2D44">
+<meta name="theme-color" content="#FEF6EC">
 <meta name="robots" content="index,follow">
 <link rel="canonical" href="https://momcatalog.com/tools/etsy-title-tag-checker/">
 <link rel="icon" href="/assets/favicon.ico" sizes="any">
@@ -61,10 +61,10 @@
 @font-face{font-family:"Nunito FGB";src:url(/assets/fonts/Nunito-Regular.ttf) format("truetype");font-weight:400;font-display:swap}
 @font-face{font-family:"Nunito FGB";src:url(/assets/fonts/Nunito-Semibold.ttf) format("truetype");font-weight:600;font-display:swap}
 @font-face{font-family:"Nunito FGB";src:url(/assets/fonts/Nunito-ExtraBold.ttf) format("truetype");font-weight:800;font-display:swap}
-:root{--green:#1D2D44;--green-mid:#2E4268;--orange:#C0392B;--orange-text:#C0392B;--cream:#FAF4E8;--ink:#1D2D44;--muted:#55607A;--sage:#F2E5CC;--line:#E6D6B4;--serif:"Arvo",Georgia,"Times New Roman",serif;--sans:"Nunito FGB","Segoe UI",system-ui,sans-serif}
+:root{--green:#1A1A1A;--green-mid:#333333;--orange:#E66455;--orange-text:#E66455;--cream:#FEF6EC;--ink:#1A1A1A;--muted:#4A4A4A;--sage:#FFF1CC;--line:#E6D6B4;--serif:"Arvo",Georgia,"Times New Roman",serif;--sans:"Nunito FGB","Segoe UI",system-ui,sans-serif}
 *{box-sizing:border-box}
 html{scroll-behavior:smooth}
-body{margin:0;background:#FAF4E8;color:var(--ink);font-family:var(--sans);font-size:18px;line-height:1.55}
+body{margin:0;background:#FEF6EC;color:var(--ink);font-family:var(--sans);font-size:18px;line-height:1.55}
 img{max-width:100%;height:auto;display:block}
 a{color:var(--green)}
 .wrap{max-width:1080px;margin:0 auto;padding:0 20px}
@@ -83,10 +83,10 @@ section{padding:48px 0}
 .brand img{width:38px;height:38px;border-radius:50%;background:var(--cream)}
 .top nav{display:flex;flex-wrap:wrap;gap:10px 16px}
 .top nav a{color:var(--cream);text-decoration:none;font-weight:800;font-size:15px}
-.top nav a:hover,.top nav a:focus-visible{color:#F2E5CC;outline:none}
-.top nav a[aria-current="page"]{color:#F2E5CC}
+.top nav a:hover,.top nav a:focus-visible{color:#FFF1CC;outline:none}
+.top nav a[aria-current="page"]{color:#FFF1CC}
 .socials{display:flex;flex-wrap:wrap;justify-content:center;align-items:center;gap:10px;margin:16px 0 8px}
-.socials a{display:inline-flex;align-items:center;justify-content:center;width:42px;height:42px;border-radius:50%;border:2px solid rgba(254,247,229,.4);color:var(--cream);text-decoration:none}
+.socials a{display:inline-flex;align-items:center;justify-content:center;width:42px;height:42px;border-radius:50%;border:2px solid rgba(254,246,236,.4);color:var(--cream);text-decoration:none}
 .socials a:hover,.socials a:focus-visible{background:var(--green-mid);border-color:var(--cream);color:var(--cream);outline:none}
 .socials svg{width:20px;height:20px;fill:currentColor;display:block}
 .top .socials{margin:0;gap:6px;flex:none}
@@ -94,7 +94,7 @@ section{padding:48px 0}
 .btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;min-height:52px;padding:12px 22px;border-radius:999px;font-weight:800;font-size:17px;text-decoration:none;border:3px solid var(--green);transition:transform .1s;font-family:var(--sans);cursor:pointer;background:transparent;color:var(--green)}
 .btn:active{transform:scale(.98)}
 .btn-orange{background:var(--orange);border-color:var(--orange);color:#fff}
-.btn-orange:hover{background:#962E24;border-color:#962E24}
+.btn-orange:hover{background:#C94A3C;border-color:#C94A3C}
 .btn-green{background:var(--green);color:var(--cream)}
 .btn-green:hover{background:var(--green-mid);border-color:var(--green-mid)}
 .btn-ghost{background:transparent;color:var(--green)}
@@ -157,14 +157,14 @@ input:focus,select:focus,textarea:focus{outline:3px solid var(--orange);outline-
 .result .stat{font-family:var(--serif);font-weight:700;font-size:clamp(28px,5vw,36px);color:var(--green);margin:0}
 .result .stat-label{font-size:14px;font-weight:800;letter-spacing:.08em;text-transform:uppercase;color:var(--muted)}
 .result ul{margin:12px 0 0;padding-left:1.2em}
-.winner{border-color:var(--green);box-shadow:0 0 0 3px rgba(29,45,68,.12)}
+.winner{border-color:var(--green);box-shadow:0 0 0 3px rgba(26,26,26,.12)}
 .counts{display:flex;flex-wrap:wrap;gap:10px;margin:8px 0 14px}
 .pill{display:inline-flex;align-items:center;gap:6px;background:var(--sage);border-radius:999px;padding:6px 12px;font-weight:800;font-size:14px}
-.pill.over,.field-over{color:#962E24;background:#F2E5CC}
+.pill.over,.field-over{color:#C94A3C;background:#FFF1CC}
 .pill.ok{color:var(--green)}
 .tag-list{display:flex;flex-wrap:wrap;gap:8px;margin:10px 0}
 .tag-chip{background:#fff;border:2px solid var(--line);border-radius:999px;padding:6px 12px;font-weight:700;font-size:14px}
-.tag-chip.over{border-color:#962E24;color:#962E24}
+.tag-chip.over{border-color:#C94A3C;color:#C94A3C}
 .tag-chip.dup{border-color:var(--orange);color:var(--orange-text)}
 .preview-box{background:#fff;border:2px solid var(--line);border-radius:16px;padding:16px;white-space:pre-wrap;font-family:ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;font-size:15px;min-height:8em}
 .menu-grid{display:grid;gap:14px}
@@ -242,11 +242,12 @@ input:focus,select:focus,textarea:focus{outline:3px solid var(--orange);outline-
 <link rel="stylesheet" href="/css/site-nav.css?v=invite-20261229">
 <style id="mc-footer-touch">@media (max-width:768px){footer .links{gap:0 22px}footer .links a{display:inline-flex;align-items:center;justify-content:center;min-height:44px;min-width:44px;box-sizing:border-box}}</style>
 <link rel="stylesheet" href="/css/tool-links.css?v=20261229">
+<link rel="stylesheet" href="/css/doodle.css?v=2">
 </head>
 <body>
 <header class="top">
   <div class="wrap">
-    <a class="brand" href="/"><img src="/assets/mc-ranger-badge.png" alt="" width="38" height="38">The Mom Catalog</a>
+    <a class="brand" href="/"><img src="/assets/doodles/ranger-wave.png" alt="Ranger the robot waving" width="38" height="38">The Mom Catalog</a>
     <details class="site-nav-wrap">
       <summary class="nav-toggle">Menu</summary>
       <nav id="site-nav" aria-label="Site"><a href="/guides/">AI helpers</a><a href="/tools/">Free tools</a><a href="/forms/">Fill-In Forms</a><a href="/free-printables-for-moms/">Free printables</a><a href="/blog/">Blog</a><a href="/start-ai/">Start here</a><a href="/about/">About</a></nav>
@@ -259,6 +260,7 @@ input:focus,select:focus,textarea:focus{outline:3px solid var(--orange);outline-
       <p class="crumbs"><a href="/">Home</a> · <a href="/tools/">Tools</a> · Etsy title and tag checker</p>
       <p class="kicker">Free checker</p>
       <h1>Etsy title and tag checker</h1>
+      <picture><source srcset="/assets/doodles/mom-point.webp" type="image/webp"><img class="dd-hero-char" src="/assets/doodles/mom-point.png" alt="Mom pointing" loading="lazy" decoding="async"></picture>
       <div class="pine" aria-hidden="true"><svg viewBox="0 0 18 22"><path d="M9 0C10 7 11 9 18 11C11 13 10 15 9 22C8 15 7 13 0 11C7 9 8 7 9 0Z"/></svg></div>
       <p class="promise">Count it before you paste: titles up to 140 characters, up to 13 tags, 20 characters each.</p>
       <div class="share-bar" data-share></div>
@@ -295,7 +297,7 @@ input:focus,select:focus,textarea:focus{outline:3px solid var(--orange);outline-
 <!-- mc-invite:start -->
 <section class="mc-invite" aria-labelledby="mc-invite-title" data-cta-placement="invite_card">
   <div class="mc-invite__card">
-    <img class="mc-invite__mascot" src="/assets/mc-ranger-badge.png" alt="" width="72" height="72" loading="lazy" decoding="async">
+    <img class="mc-invite__mascot" src="/assets/doodles/ranger-wave.png" alt="" width="72" height="72" loading="lazy" decoding="async">
     <div class="mc-invite__content">
       <h2 class="mc-invite__title" id="mc-invite-title">Get your own bot</h2>
       <p class="mc-invite__text">I run my whole business with bots. Yes, really. Want your own? Here's my invite link.</p>
@@ -331,7 +333,7 @@ input:focus,select:focus,textarea:focus{outline:3px solid var(--orange);outline-
 </main>
 <footer>
   <div class="wrap">
-    <img class="fgb" src="/assets/mc-ranger-badge.png" alt="The Mom Catalog badge" width="64" height="64">
+    <img class="fgb" src="/assets/doodles/ranger-wave.png" alt="Ranger the robot waving" width="64" height="64">
     <div class="socials" aria-label="Social media">
       <a href="https://www.facebook.com/profile.php?id=61596710744294" target="_blank" rel="noopener" aria-label="Facebook"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M22 12a10 10 0 1 0-11.56 9.88v-7H8.1V12h2.34V9.8c0-2.3 1.37-3.58 3.47-3.58.7 0 1.44.12 2.16.24v2.38h-1.22c-1.2 0-1.57.75-1.57 1.52V12h2.67l-.43 2.88h-2.24v7A10 10 0 0 0 22 12z"/></svg></a>
       <a href="https://www.pinterest.com/tanderson7712/" target="_blank" rel="noopener" aria-label="Pinterest: @tanderson7712"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12.02 2C6.63 2 3 5.8 3 10.52c0 3 1.78 5.33 4.55 6.07.4.07.61-.18.61-.4 0-.2-.01-.86-.01-1.56-1.85.4-2.24-.79-2.24-.79-.3-.77-.74-1-.74-1-.6-.41.05-.4.05-.4.67.05 1.02.69 1.02.69.6 1.02 1.56.73 1.94.55.06-.43.23-.73.42-.9-1.48-.17-3.03-.74-3.03-3.28 0-.73.26-1.32.68-1.78-.07-.17-.3-.86.06-1.78 0 0 .56-.18 1.83.68a6.3 6.3 0 0 1 3.33 0c1.27-.86 1.83-.68 1.83-.68.36.92.13 1.61.07 1.78.42.46.68 1.05.68 1.78 0 2.55-1.56 3.11-3.04 3.27.24.21.45.62.45 1.25 0 .9-.01 1.63-.01 1.85 0 .22.2.48.61.4A7.02 7.02 0 0 0 21 10.52C21 5.8 16.42 2 12.02 2z"/></svg></a>

@@ -1,13 +1,13 @@
 @import url("/css/invite-card.css?v=20261229");
 /* Shared site header, mobile menu, and topic buttons. Loaded last so it can override older header CSS. */
-.top{background:var(--green,#1D2D44);color:var(--cream,#FAF4E8);position:sticky;top:0;z-index:20}
+.top{background:var(--green,#1A1A1A);color:var(--cream,#FEF6EC);position:sticky;top:0;z-index:20}
 .top .wrap{
   display:flex;align-items:center;justify-content:space-between;
   min-height:60px;height:60px;gap:12px;
   flex-wrap:nowrap;padding-top:0;padding-bottom:0;
 }
-.brand{display:flex;align-items:center;gap:10px;color:var(--cream,#FAF4E8);text-decoration:none;font-family:var(--serif,"Arvo",Georgia,serif);font-weight:700;font-size:19px;white-space:nowrap}
-.brand img{width:38px;height:38px;border-radius:50%;background:var(--cream,#FAF4E8)}
+.brand{display:flex;align-items:center;gap:10px;color:var(--cream,#FEF6EC);text-decoration:none;font-family:var(--serif,"Arvo",Georgia,serif);font-weight:700;font-size:19px;white-space:nowrap}
+.brand img{width:38px;height:38px;border-radius:50%;background:var(--cream,#FEF6EC)}
 .top .socials{display:none !important}
 
 .site-nav-wrap{position:relative;margin-left:auto}
@@ -15,37 +15,37 @@
   list-style:none;cursor:pointer;
   display:inline-flex;align-items:center;justify-content:center;gap:8px;
   min-height:44px;min-width:44px;padding:8px 14px;border-radius:999px;
-  border:2px solid rgba(254,247,229,.45);background:transparent;
-  color:var(--cream,#FAF4E8);font-weight:800;font-size:16px;font-family:var(--sans,"Nunito FGB",Nunito,sans-serif);
+  border:2px solid rgba(254,246,236,.45);background:transparent;
+  color:var(--cream,#FEF6EC);font-weight:800;font-size:16px;font-family:var(--sans,"Nunito FGB",Nunito,sans-serif);
 }
 .site-nav-wrap > summary::-webkit-details-marker{display:none}
 .site-nav-wrap > summary::marker{content:""}
 .site-nav-wrap > summary:hover,
-.site-nav-wrap > summary:focus-visible{background:var(--green-mid,#2E4268);border-color:var(--cream,#FAF4E8);outline:none}
-.site-nav-wrap[open] > summary{background:var(--green-mid,#2E4268);border-color:var(--cream,#FAF4E8)}
+.site-nav-wrap > summary:focus-visible{background:var(--green-mid,#333333);border-color:var(--cream,#FEF6EC);outline:none}
+.site-nav-wrap[open] > summary{background:var(--green-mid,#333333);border-color:var(--cream,#FEF6EC)}
 
 .top nav#site-nav{
   display:none;flex-direction:column;gap:0;
   position:absolute;right:0;top:calc(100% + 8px);
   min-width:min(280px,calc(100vw - 32px));
-  background:var(--green,#1D2D44);
-  border:2px solid rgba(254,247,229,.35);
+  background:var(--green,#1A1A1A);
+  border:2px solid rgba(254,246,236,.35);
   border-radius:16px;
   padding:8px;
-  box-shadow:0 12px 32px rgba(29,45,68,.28);
+  box-shadow:0 12px 32px rgba(26,26,26,.28);
   width:max-content;
   flex-wrap:nowrap;
 }
 .site-nav-wrap[open] nav#site-nav{display:flex}
 .top nav#site-nav a{
-  color:var(--cream,#FAF4E8);text-decoration:none;font-weight:800;font-size:17px;
+  color:var(--cream,#FEF6EC);text-decoration:none;font-weight:800;font-size:17px;
   display:flex;align-items:center;
   min-height:48px;padding:10px 16px;border-radius:12px;
   white-space:nowrap;
 }
 .top nav#site-nav a:hover,
-.top nav#site-nav a:focus-visible{background:var(--green-mid,#2E4268);color:#FAF4E8;outline:none}
-.top nav#site-nav a[aria-current="page"]{color:#F2E5CC}
+.top nav#site-nav a:focus-visible{background:var(--green-mid,#333333);color:#FEF6EC;outline:none}
+.top nav#site-nav a[aria-current="page"]{color:#FFF1CC}
 
 /* Desktop: always-visible row, no menu button */
 @media (min-width:860px){
@@ -74,18 +74,18 @@ a.topic-btn{
   min-height:48px;padding:12px 18px;
   border-radius:999px;
   background:#fff;
-  border:2px solid var(--green,#1D2D44);
-  color:var(--green,#1D2D44);
+  border:2px solid var(--green,#1A1A1A);
+  color:var(--green,#1A1A1A);
   font-family:var(--sans,"Nunito FGB",Nunito,sans-serif);
   font-weight:800;font-size:16px;line-height:1.2;
   text-decoration:none;text-align:center;
-  box-shadow:0 1px 0 rgba(29,45,68,.06);
+  box-shadow:0 1px 0 rgba(26,26,26,.06);
 }
 .topic-buttons .topic-btn:hover,
 .topic-buttons .topic-btn:focus-visible,
 a.topic-btn:hover,
 a.topic-btn:focus-visible{
-  background:var(--green,#1D2D44);color:var(--cream,#FAF4E8);outline:none;
+  background:var(--green,#1A1A1A);color:var(--cream,#FEF6EC);outline:none;
 }
 #cat-family-home,#cat-relationships,#cat-life-adhd,#cat-health,#cat-money,
 #cat-shop,#cat-town,#cat-pets,#guide-cats,#topics,
@@ -102,32 +102,32 @@ nav.guide-cats{
 nav.guide-cats a{
   display:inline-flex;align-items:center;justify-content:center;
   min-height:48px;padding:12px 18px;border-radius:999px;
-  background:#fff;border:2px solid var(--green,#1D2D44);
-  color:var(--green,#1D2D44)!important;
+  background:#fff;border:2px solid var(--green,#1A1A1A);
+  color:var(--green,#1A1A1A)!important;
   font-weight:800;font-size:16px;line-height:1.2;text-decoration:none;text-align:center;
 }
 nav.guide-cats a:hover,
 nav.guide-cats a:focus-visible{
-  background:var(--green,#1D2D44);color:var(--cream,#FAF4E8)!important;
+  background:var(--green,#1A1A1A);color:var(--cream,#FEF6EC)!important;
 }
 
 @media (max-width:640px){
   .topic-buttons .topic-btn,
   a.topic-btn,
   nav.guide-cats a{
-    flex: 1 1 calc(50% - 10px);
-    padding: 12px 10px;
-    box-sizing: border-box;
+    flex:1 1 calc(50% - 10px);
+    padding:12px 10px;
+    box-sizing:border-box;
   }
 }
 
 /* The Mom Catalog palette (rebrand preview). Loaded after each page's inline styles, so these win sitewide. */
-:root{--green:#1D2D44;--green-mid:#2E4268;--orange:#C0392B;--orange-text:#C0392B;--cream:#FAF4E8;--ink:#1D2D44;--sage:#F2E5CC;--line:#E6D6B4}
-body{background-color:#FAF4E8}
-.top{background:#1D2D44}
-.site-nav-wrap > summary:hover,.site-nav-wrap > summary:focus-visible,.site-nav-wrap[open] > summary{background:#2E4268}
-.top nav#site-nav{background:#1D2D44}
-.top nav#site-nav a:hover,.top nav#site-nav a:focus-visible{background:#2E4268}
-.top nav#site-nav a[aria-current="page"]{color:#FAF4E8;text-decoration:underline;text-decoration-color:#F2E5CC;text-decoration-thickness:3px;text-underline-offset:5px}
+:root{--green:#1A1A1A;--green-mid:#333333;--orange:#E66455;--orange-text:#E66455;--cream:#FEF6EC;--ink:#1A1A1A;--sage:#FFF1CC;--line:#E6D6B4}
+body{background-color:#FEF6EC}
+.top{background:#1A1A1A}
+.site-nav-wrap > summary:hover,.site-nav-wrap > summary:focus-visible,.site-nav-wrap[open] > summary{background:#333333}
+.top nav#site-nav{background:#1A1A1A}
+.top nav#site-nav a:hover,.top nav#site-nav a:focus-visible{background:#333333}
+.top nav#site-nav a[aria-current="page"]{color:#FEF6EC;text-decoration:underline;text-decoration-color:#FFF1CC;text-decoration-thickness:3px;text-underline-offset:5px}
 /* Chrome sizes a closed <details> body at zero, which hid the desktop menu row. Let the nav count for layout on desktop. */
 @media (min-width:860px){.site-nav-wrap::details-content{content-visibility:visible;display:contents}}

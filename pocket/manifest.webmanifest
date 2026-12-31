@@ -6,8 +6,8 @@
   "start_url": "/pocket/",
   "scope": "/pocket/",
   "display": "standalone",
-  "background_color": "#FAF4E8",
-  "theme_color": "#1D2D44",
+  "background_color": "#FEF6EC",
+  "theme_color": "#FEF6EC",
   "lang": "en",
   "categories": [
     "lifestyle",
