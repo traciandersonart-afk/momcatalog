@@ -1,0 +1,224 @@
+/* Mom Catalog Brand Kit v2 (Doodles). Loaded last on every page so it wins over older page styles. */
+@font-face{font-family:"Poppins";src:url(/assets/fonts/Poppins-Regular.woff) format("woff");font-weight:400;font-style:normal;font-display:swap}
+@font-face{font-family:"Poppins";src:url(/assets/fonts/Poppins-Medium.woff) format("woff");font-weight:500;font-style:normal;font-display:swap}
+@font-face{font-family:"Poppins";src:url(/assets/fonts/Poppins-SemiBold.woff) format("woff");font-weight:600;font-style:normal;font-display:swap}
+@font-face{font-family:"Poppins";src:url(/assets/fonts/Poppins-Bold.woff) format("woff");font-weight:700 900;font-style:normal;font-display:swap}
+
+:root{
+  --dd-cream:#FEF6EC;--dd-ink:#1A1A1A;--dd-red:#E66455;--dd-red-dark:#C94A3C;--dd-sun:#FED43B;--dd-sky:#65B5E4;--dd-butter:#FFF1CC;
+  --green:#1A1A1A;--green-mid:#333333;--orange:#E66455;--orange-text:#C94A3C;--cream:#FEF6EC;--ink:#1A1A1A;--sage:#FFF1CC;--line:#1A1A1A;--muted:#4A4A4A;
+  --serif:"Poppins","Segoe UI",system-ui,sans-serif;--sans:"Poppins","Segoe UI",system-ui,sans-serif;
+  --dd-spark:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'%3E%3Cpath d='M12 1c.8 6.2 4 9.4 11 11-7 1.6-10.2 4.8-11 11-.8-6.2-4-9.4-11-11 7-1.6 10.2-4.8 11-11z' fill='%23FED43B' stroke='%231A1A1A' stroke-width='1.6' stroke-linejoin='round'/%3E%3C/svg%3E");
+}
+
+html{background:var(--dd-cream)}
+body{background-color:var(--dd-cream);color:var(--dd-ink)}
+body,button,input,select,textarea,summary{font-family:"Poppins","Segoe UI",system-ui,-apple-system,sans-serif}
+h1,h2,h3,h4,h5,h6,summary,.brand,.mc-logo,.promise,.mc-fold-label{font-family:"Poppins","Segoe UI",system-ui,sans-serif!important;font-style:normal}
+h1,h2,h3,h4{font-weight:700!important;letter-spacing:-.01em;color:var(--dd-ink)}
+h1{line-height:1.1}
+.kicker,.mf-kicker,.eyebrow,.mc-pocket-kicker,.hs-kicker,.cal-kicker,[class$="-kicker"]{font-family:"Poppins",system-ui,sans-serif!important;font-weight:600!important;letter-spacing:.12em}
+code,pre,kbd,samp{font-family:ui-monospace,SFMono-Regular,Menlo,Consolas,monospace}
+
+/* ---------- Header / nav (inner pages) ---------- */
+.top{background:var(--dd-cream)!important;color:var(--dd-ink)!important;border-bottom:3px solid var(--dd-ink)}
+.top .wrap{min-height:68px;height:auto}
+.brand{color:var(--dd-ink)!important;font-weight:700!important;font-size:21px;letter-spacing:-.01em}
+.brand img{width:46px;height:46px;border-radius:0;background:transparent;object-fit:contain}
+.site-nav-wrap > summary{border:3px solid var(--dd-ink)!important;color:var(--dd-ink)!important;background:#fff!important;font-family:"Poppins",sans-serif!important;font-weight:600}
+.site-nav-wrap > summary:hover,.site-nav-wrap > summary:focus-visible,.site-nav-wrap[open] > summary{background:var(--dd-sun)!important;border-color:var(--dd-ink)!important}
+.top nav#site-nav{background:#fff!important;border:3px solid var(--dd-ink)!important;border-radius:20px;box-shadow:5px 5px 0 var(--dd-ink)}
+.top nav#site-nav a{color:var(--dd-ink)!important;font-weight:600}
+.top nav#site-nav a:hover,.top nav#site-nav a:focus-visible{background:var(--dd-butter)!important;color:var(--dd-ink)!important}
+.top nav#site-nav a[aria-current="page"]{color:var(--dd-ink)!important;text-decoration:underline;text-decoration-color:var(--dd-red)!important;text-decoration-thickness:3px;text-underline-offset:6px}
+@media (min-width:860px){
+  .top nav#site-nav,.site-nav-wrap nav#site-nav,.site-nav-wrap[open] nav#site-nav{background:transparent!important;border:0!important;box-shadow:none}
+  .top nav#site-nav a{font-size:15px}
+  .top nav#site-nav a:hover,.top nav#site-nav a:focus-visible{background:var(--dd-sun)!important}
+}
+
+/* ---------- Homepage masthead ---------- */
+.mc-topbar{height:0!important}
+.mc-mast{background:var(--dd-cream)!important}
+.mc-mast .wrap{padding-top:22px}
+.mc-logo{gap:14px!important;align-items:center}
+.mc-logo .mc-ranger{height:92px!important;width:auto}
+.dd-wordmark{font-family:"Poppins",system-ui,sans-serif;font-weight:700;font-size:clamp(30px,4.4vw,50px);line-height:1;color:var(--dd-ink);letter-spacing:-.02em;white-space:nowrap}
+.mc-nav-desk{border-top:3px solid var(--dd-ink)!important;border-bottom:3px solid var(--dd-ink)!important}
+.mc-nav-desk a{font-weight:600!important}
+.mc-nav-desk a:hover,.mc-nav-desk a:focus-visible{color:var(--dd-red-dark)!important;text-decoration-color:var(--dd-sun)!important}
+.mc-nav-mob summary{border:3px solid var(--dd-ink)!important;font-weight:600!important}
+.mc-formerly{background:var(--dd-butter)!important;border-bottom:3px solid var(--dd-ink)!important;font-weight:500!important}
+.mc-formerly span{border-left-color:var(--dd-sky)!important;border-right-color:var(--dd-sky)!important}
+@media (max-width:640px){.mc-logo .mc-ranger{height:70px!important}.mc-mast .wrap{padding-top:12px}}
+
+/* ---------- Hero art ---------- */
+.mc-hero-art img{max-height:420px!important;width:auto;max-width:100%}
+.mc-bubble{border:3px solid var(--dd-ink)!important;border-radius:22px!important;box-shadow:5px 5px 0 var(--dd-sky)!important;font-weight:500!important}
+.mc-bubble:after{border-right-width:3px!important;border-bottom-width:3px!important}
+.hero{border-bottom:3px solid var(--dd-ink)!important}
+
+/* ---------- Buttons ---------- */
+.btn,.hs-btn,.cal-btn,.mcb-btn,.mc-invite a.mc-invite__button,a.mc-pocket-promo__text + a,.mc-pocket-promo a[href="/pocket/"]{
+  border-radius:999px!important;font-family:"Poppins",sans-serif!important;font-weight:700!important;
+}
+.btn-orange,.hs-btn,.cal-btn,.mcb-btn,.mc-invite a.mc-invite__button,.mc-pocket-promo a[href="/pocket/"]{
+  background:var(--dd-red)!important;border:3px solid var(--dd-ink)!important;color:#fff!important;
+  box-shadow:4px 4px 0 var(--dd-ink)!important;text-shadow:0 1px 0 rgba(26,26,26,.18);
+}
+.btn-orange:hover,.hs-btn:hover,.cal-btn:hover,.mcb-btn:hover,.mc-invite a.mc-invite__button:hover,.mc-pocket-promo a[href="/pocket/"]:hover{
+  background:var(--dd-red-dark)!important;border-color:var(--dd-ink)!important;color:#fff!important;
+}
+.btn-orange:active,.hs-btn:active,.cal-btn:active{transform:translate(2px,2px);box-shadow:2px 2px 0 var(--dd-ink)!important}
+.btn-ghost,.btn-green{background:#fff!important;border:3px solid var(--dd-ink)!important;color:var(--dd-ink)!important;box-shadow:4px 4px 0 var(--dd-ink)!important}
+.btn-ghost:hover,.btn-green:hover{background:var(--dd-sun)!important;color:var(--dd-ink)!important;border-color:var(--dd-ink)!important}
+.mcb-btn.mcb-navy{background:var(--dd-ink)!important;color:#fff!important}
+.topic-buttons .topic-btn,a.topic-btn,nav.guide-cats a{border:3px solid var(--dd-ink)!important;font-weight:600!important;box-shadow:3px 3px 0 var(--dd-ink)}
+.topic-buttons .topic-btn:hover,a.topic-btn:hover,nav.guide-cats a:hover{background:var(--dd-sun)!important;color:var(--dd-ink)!important}
+
+/* ---------- Cards & panels: white, rounded, charcoal outline ---------- */
+.card,.mc-card,.mcb-card,.mc-shortcut,.freecard,.newhere,.faq details,.mc-invite .mc-invite__card,.mc-pocket-promo__inner,.hs-box,.cal-box,.ctabox,.share-btn{
+  background:#fff;
+}
+.card,.mc-card,.mcb-card,.mc-shortcut{border:3px solid var(--dd-ink)!important;border-radius:22px!important;box-shadow:5px 5px 0 rgba(26,26,26,.9)!important;background:#fff!important}
+.card:hover,.mc-card:hover,.mc-shortcut:hover{transform:translate(-1px,-1px)}
+.mc-invite .mc-invite__card{border:3px solid var(--dd-ink)!important;border-radius:24px!important;background:#fff!important;box-shadow:6px 6px 0 var(--dd-sky)}
+.mc-invite img.mc-invite__mascot{border-radius:0!important;background:transparent!important;object-fit:contain!important;width:84px!important;height:84px!important}
+.mc-pocket-promo__inner{border:3px solid var(--dd-ink)!important;border-radius:26px!important;background:#fff!important;box-shadow:6px 6px 0 var(--dd-sun)}
+.mc-pocket-promo__inner img{object-fit:contain}
+.hs-box,.cal-box{border:3px solid var(--dd-ink)!important;border-radius:26px!important;box-shadow:6px 6px 0 rgba(26,26,26,.9)}
+.faq details,.newhere{border:3px solid var(--dd-ink)!important;border-radius:18px!important}
+.faq summary{font-weight:600!important}
+.mc-ranger-note{border:3px solid var(--dd-ink)!important;border-left:3px solid var(--dd-ink)!important;border-radius:20px!important;background:#fff!important}
+.mc-ranger-note img{height:84px!important}
+.share-btn{border:2px solid var(--dd-ink)!important;font-weight:600!important}
+.share-btn:hover,.share-btn:focus-visible{background:var(--dd-sun)!important;border-color:var(--dd-ink)!important}
+input:not([type=checkbox]):not([type=radio]):not([type=range]),select,textarea{border-radius:12px}
+:focus-visible{outline-color:var(--dd-sky)}
+
+/* sparkle divider instead of the old ornament */
+.pine svg{display:none!important}
+.pine{display:block;width:28px;height:28px;margin:10px auto;background:var(--dd-spark) center/contain no-repeat}
+
+/* ---------- Footer ---------- */
+footer{background:var(--dd-ink)!important;color:var(--dd-cream)!important;border-top:6px solid var(--dd-sun)}
+footer a{color:var(--dd-cream)!important}
+footer img.fgb{width:76px!important;height:76px!important;object-fit:contain;border-radius:0!important;background:transparent!important}
+
+/* ---------- Doodle characters placed by the redesign ---------- */
+.dd-hero-char{display:block;width:auto;max-width:100%;height:auto;max-height:230px;margin:6px auto 0;object-fit:contain}
+.hero .dd-hero-char,.pagehero .dd-hero-char{max-height:210px}
+.dd-404-art{display:flex;justify-content:center;align-items:flex-end;gap:8px;margin:0 auto 8px}
+.dd-404-art img{height:220px;width:auto;max-width:46%}
+.badge.dd-hide-old{display:none!important}
+
+/* Closet Amnesia feature card */
+.dd-closet{padding:36px 0}
+.dd-closet .wrap{max-width:1080px;margin:0 auto;padding-left:20px;padding-right:20px}
+.dd-closet-card{display:grid;grid-template-columns:minmax(0,1fr) 260px;gap:24px;align-items:center;background:#fff;border:3px solid var(--dd-ink);border-radius:28px;box-shadow:7px 7px 0 var(--dd-sky);padding:30px 34px}
+.dd-closet-card .dd-tag{display:inline-block;background:var(--dd-sun);border:2px solid var(--dd-ink);border-radius:999px;padding:4px 14px;font-weight:700;font-size:14px;margin:0 0 12px;color:var(--dd-ink)}
+.dd-closet-card h2{margin:0 0 6px;font-size:clamp(28px,3.4vw,40px);line-height:1.1}
+.dd-closet-card .dd-line{margin:0 0 10px;font-weight:600;font-size:20px;color:var(--dd-red-dark)}
+.dd-closet-card p{margin:0 0 18px;font-size:17px;line-height:1.5}
+.dd-closet-card img{display:block;width:100%;height:auto;max-height:280px;object-fit:contain}
+.dd-closet-actions{display:flex;flex-wrap:wrap;gap:14px;align-items:center}
+.dd-btn{display:inline-flex;align-items:center;justify-content:center;min-height:52px;padding:12px 24px;border-radius:999px;background:var(--dd-red);border:3px solid var(--dd-ink);color:#fff!important;font-weight:700;font-size:17px;text-decoration:none;box-shadow:4px 4px 0 var(--dd-ink)}
+.dd-btn:hover{background:var(--dd-red-dark)}
+.dd-btn-ghost{background:#fff;color:var(--dd-ink)!important}
+.dd-btn-ghost:hover{background:var(--dd-sun)}
+.dd-textlink{font-weight:600;color:var(--dd-ink);text-decoration:underline;text-decoration-color:var(--dd-red);text-decoration-thickness:3px;text-underline-offset:4px}
+@media (max-width:760px){.dd-closet-card{grid-template-columns:minmax(0,1fr);text-align:center;padding:26px 20px}.dd-closet-card img{max-height:230px;margin:0 auto;width:auto}.dd-closet-actions{justify-content:center}.dd-closet-card img{order:-1}}
+
+/* Mom's friend spot */
+.dd-friend{padding:30px 0}
+.dd-friend .wrap{max-width:980px;margin:0 auto;padding:0 20px}
+.dd-friend-card{display:grid;grid-template-columns:200px minmax(0,1fr);gap:22px;align-items:center;background:var(--dd-butter);border:3px solid var(--dd-ink);border-radius:28px;padding:22px 28px;box-shadow:6px 6px 0 var(--dd-sun)}
+.dd-friend-card img{width:100%;height:auto;max-height:220px;object-fit:contain}
+.dd-friend-card h2{margin:0 0 8px;font-size:clamp(24px,3vw,32px)}
+.dd-friend-card p{margin:0 0 8px;font-size:17px;line-height:1.5}
+@media (max-width:640px){.dd-friend-card{grid-template-columns:minmax(0,1fr);text-align:center}.dd-friend-card img{max-height:190px;width:auto;margin:0 auto}}
+
+/* Closet Amnesia page */
+.dd-ca-hero{padding:40px 0 20px}
+.dd-ca-grid{display:grid;grid-template-columns:minmax(0,1.2fr) minmax(0,.8fr);gap:30px;align-items:center;max-width:1080px;margin:0 auto;padding:0 20px}
+.dd-ca-grid img{width:100%;height:auto;max-height:420px;object-fit:contain}
+.dd-ca-hero h1{font-size:clamp(36px,5vw,60px);margin:6px 0 8px}
+.dd-ca-tag{font-weight:600;font-size:clamp(20px,2.4vw,26px);color:var(--dd-red-dark);margin:0 0 14px}
+.dd-ca-hero p{font-size:18px;line-height:1.55}
+.dd-steps{max-width:980px;margin:0 auto;padding:20px 20px 10px;display:grid;gap:18px;grid-template-columns:repeat(3,minmax(0,1fr))}
+.dd-step{background:#fff;border:3px solid var(--dd-ink);border-radius:22px;padding:20px;box-shadow:5px 5px 0 rgba(26,26,26,.9)}
+.dd-step h3{margin:0 0 6px;font-size:21px}
+.dd-step p{margin:0;line-height:1.5}
+.dd-step .dd-num{display:inline-flex;align-items:center;justify-content:center;width:36px;height:36px;border-radius:50%;background:var(--dd-sun);border:2px solid var(--dd-ink);font-weight:700;margin-bottom:10px}
+@media (max-width:760px){.dd-ca-grid{grid-template-columns:minmax(0,1fr);text-align:center}.dd-ca-grid img{max-height:300px;width:auto;margin:0 auto}.dd-steps{grid-template-columns:minmax(0,1fr)}.dd-ca-grid .dd-closet-actions{justify-content:center}}
+.dd-nudge{max-width:760px;margin:22px auto;padding:14px 18px;background:#fff;border:3px dashed var(--dd-ink);border-radius:18px;text-align:center;font-size:16px}
+
+/* tool card for closet on /tools/ */
+a.card.dd-closet-tool .dd-closet-thumb{display:block;width:120px;height:auto;margin:16px auto 0}
+
+@media print{
+  .dd-closet,.dd-friend,.dd-hero-char,.dd-nudge{display:none!important}
+  .card,.mc-card,.btn{box-shadow:none!important}
+}
+
+/* picture wrappers added by the redesign should not change layout */
+picture{display:contents}
+.dd-wordmark-foot{display:block;color:var(--dd-cream)!important;font-size:30px;margin:0 auto 10px;text-align:center}
+.ranger-hello img,.ranger-hello picture img{width:110px!important;height:auto}
+.mc-logo picture img.mc-ranger{height:92px!important;width:auto}
+@media (max-width:640px){.mc-logo picture img.mc-ranger{height:70px!important}}
+.forms-back-link + main .dd-form-wordmark,.dd-form-wordmark{font-family:"Poppins",system-ui,sans-serif;font-weight:700;font-size:22px;line-height:1.1!important;color:var(--dd-ink);width:auto!important;max-width:none!important}
+img.ranger-badge{border-radius:0!important;width:60px!important;height:60px!important;object-fit:contain}
+.brand-header{border-bottom:3px solid var(--dd-ink);padding-bottom:10px}
+.top-bar{background:var(--dd-sun)!important;height:8px}
+.sheet{border:3px solid var(--dd-ink)!important;border-radius:22px!important}
+
+/* source elements inside display:contents pictures must not become grid/flex items */
+picture > source{display:none!important}
+
+/* ---------- Wide doodle scenes ---------- */
+.dd-scene{display:block;box-sizing:border-box;min-width:0;max-width:100%;margin:18px auto;text-align:center}
+.dd-scene img{display:block;width:100%;max-width:100%;height:auto;object-fit:contain;margin:0 auto;background:transparent;border:0;border-radius:0;box-shadow:none}
+.dd-scene-center{width:min(100%,620px)}
+.dd-scene-center img{width:auto;max-height:400px}
+.hero .dd-scene,.pagehero .dd-scene{max-width:100%}
+.dd-kept-char{display:block;width:100px;max-width:100%;height:auto;object-fit:contain;margin:0 auto 12px}
+@media (min-width:760px){
+ .nt-hero-inner.dd-scene-hero,.cm-hero-inner.dd-scene-hero{max-width:1120px;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:28px}
+ .dd-scene-tool{margin:0;width:100%}
+}
+@media (max-width:759px){
+ .dd-scene{margin:14px auto}
+ .dd-scene-center img{max-height:300px}
+ .dd-scene-tool{width:100%;max-width:420px}
+}
+.dd-ca-grid.dd-ca-scene-grid{max-width:1200px;grid-template-columns:minmax(0,.9fr) minmax(0,1.1fr)}
+.dd-scene-closet{margin:0}
+.dd-closet-card.dd-closet-scene{grid-template-columns:minmax(0,1fr) minmax(0,.95fr)}
+.dd-closet-card .dd-scene-card{margin:0}
+.dd-closet-card .dd-scene img{max-height:none;width:100%}
+.mc-pocket-promo.dd-pocket-scene .mc-pocket-promo__inner{background:#FEF6EC;display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:28px}
+.mc-pocket-promo .dd-scene-pocket{margin:0;width:100%}
+.mc-pocket-promo .dd-scene-pocket img{display:block;width:100%;height:auto;max-height:360px}
+a.card.dd-closet-tool .dd-scene-toolcard{width:min(100%,360px);margin:16px auto 0}
+.dd-scene-group{grid-column:1/-1;display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);align-items:center;gap:24px;padding:28px 4px 12px;margin-top:12px;box-sizing:border-box;min-width:0}
+.dd-scene-group h2{font-size:clamp(28px,3.5vw,38px);line-height:1.15;margin:4px 0 12px}
+.dd-scene-group .dd-scene{margin:0}
+.dd-scene-links{display:flex;flex-direction:column;align-items:flex-start;gap:10px;margin-top:16px}
+.dd-scene-links a{color:#1A1A1A;font-weight:600;text-decoration:underline;text-underline-offset:4px}
+@media(max-width:760px){
+ .dd-ca-grid.dd-ca-scene-grid{grid-template-columns:minmax(0,1fr)}
+ .dd-closet-card.dd-closet-scene{grid-template-columns:minmax(0,1fr)}
+ .dd-closet-card .dd-scene-card{order:-1}
+ .mc-pocket-promo.dd-pocket-scene .mc-pocket-promo__inner{grid-template-columns:minmax(0,1fr);gap:14px}
+ .dd-scene-group{grid-template-columns:minmax(0,1fr);text-align:center;gap:8px}
+ .dd-scene-links{align-items:center}
+}
+@media print{
+ .dd-scene,.dd-scene-group,.dd-kept-char{display:none!important}
+}
+
+@media screen and (max-width:760px){
+ table.ftable{display:block;width:100%;max-width:100%;min-width:0;box-sizing:border-box;overflow-x:auto;-webkit-overflow-scrolling:touch}
+}
+.article a{overflow-wrap:anywhere}

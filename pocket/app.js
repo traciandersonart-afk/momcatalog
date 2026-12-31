@@ -242,7 +242,7 @@ function installHTML(){
 }
 function home(){
  const upcoming=sortedPeople().filter(p=>p.month).slice(0,3);
- return '<section class="welcome"><div><p class="eyebrow">The Mom Catalog</p><h1>What do you need<br>right now?</h1></div><img src="/pocket/ranger.webp" alt="Ranger, the Mom Catalog robot" width="82" height="120"></section>'
+ return '<section class="welcome"><div><p class="eyebrow">The Mom Catalog</p><h1>What do you need<br>right now?</h1></div><img src="/pocket/mom-phone.webp" alt="Mom holding her phone and a tote bag" width="82" height="120"></section>'
  +'<button type="button" class="primary quick" data-action="quick"><span aria-hidden="true">+</span> Save a gift idea</button>'
  +'<nav class="tiles" aria-label="Pocket Mom sections">'
  +tile("gifts","Gifts & birthdays",db.people.length?db.people.length+(db.people.length===1?" person":" people"):"Birthdays and gift ideas")
