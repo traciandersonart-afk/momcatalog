@@ -70,7 +70,7 @@ function idOf(v){
  if(!/^[a-zA-Z0-9_-]+$/.test(id))throw new Error("This backup has an invalid entry.");
  return id;
 }
-function list(a,max){if(!Array.isArray(a)||a.length>max)throw new Error("This isn't a Mom Catalog Pocket backup.");return a;}
+function list(a,max){if(!Array.isArray(a)||a.length>max)throw new Error("This isn't a Pocket Mom backup.");return a;}
 function unique(a){const s=new Set();for(const x of a){if(s.has(x.id))throw new Error("This backup contains duplicate entries.");s.add(x.id);}return a;}
 function validateEmergency(e){
  if(e==null)return null;
@@ -79,7 +79,7 @@ function validateEmergency(e){
  return {kdf:e.kdf,cipher:e.cipher,iterations:e.iterations,salt:b64(e.salt,20,40),iv:b64(e.iv,16,24),data:b64(e.data,20,300000)};
 }
 function validate(d){
- if(!d||typeof d!=="object"||d.version!==1)throw new Error("This isn't a Mom Catalog Pocket backup.");
+ if(!d||typeof d!=="object"||d.version!==1)throw new Error("This isn't a Pocket Mom backup.");
  const out=empty();
  out.people=unique(list(d.people,500).map(p=>{
   const month=p.month?Number(p.month):0,day=p.day?Number(p.day):0;
@@ -111,7 +111,7 @@ function validate(d){
 }
 function load(){
  try{const raw=localStorage.getItem(KEY);db=raw?validate(JSON.parse(raw)):empty();loadError="";}
- catch(e){db=empty();loadError="Pocket couldn't read the saved information in this browser. Restore a backup or delete everything in Settings to start over.";}
+ catch(e){db=empty();loadError="Pocket Mom couldn't read the saved information in this browser. Restore a backup or delete everything in Settings to start over.";}
 }
 function commit(change,allowReset){
  if(loadError&&!allowReset)throw new Error(loadError);
@@ -119,7 +119,7 @@ function commit(change,allowReset){
  let base=db;
  if(!loadError){
   try{const raw=localStorage.getItem(KEY);base=raw?validate(JSON.parse(raw)):empty();}
-  catch(e){throw new Error("Pocket couldn't read your saved information. Open Settings to restore a backup.");}
+  catch(e){throw new Error("Pocket Mom couldn't read your saved information. Open Settings to restore a backup.");}
  }
  const next=structuredClone(base);
  change(next);
@@ -234,17 +234,17 @@ const icons={
  settings:'<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 7h16M4 17h16"/><circle cx="9" cy="7" r="3"/><circle cx="15" cy="17" r="3"/></svg>'
 };
 function installHTML(){
- return '<div id="install" class="panel"><h2>Put Pocket on your home screen</h2><p>It opens like an app and works without internet after its first visit.</p>'
- +(installEvent?'<button type="button" class="primary full" data-action="install">Install Pocket</button>':'')
+ return '<div id="install" class="panel"><h2>Put Pocket Mom on your home screen</h2><p>It opens like an app and works without internet after its first visit.</p>'
+ +(installEvent?'<button type="button" class="primary full" data-action="install">Install Pocket Mom</button>':'')
  +'<div class="install-grid"><div><h3>iPhone or iPad</h3><ol><li>Open this page in Safari.</li><li>Tap <b>Share</b>.</li><li>Tap <b>Add to Home Screen</b>, then <b>Add</b>.</li></ol></div>'
  +'<div><h3>Android</h3><ol><li>Open this page in Chrome.</li><li>Tap the <b>three-dot menu</b>.</li><li>Tap <b>Add to Home screen</b> or <b>Install app</b>.</li></ol></div></div>'
- +'<p class="small">On iPhone, use Pocket from the same place each time. Safari and a home screen app may keep separate information. Download a backup in one and restore it in the other if you need to move your lists.</p></div>';
+ +'<p class="small">On iPhone, use Pocket Mom from the same place each time. Safari and a home screen app may keep separate information. Download a backup in one and restore it in the other if you need to move your lists.</p></div>';
 }
 function home(){
  const upcoming=sortedPeople().filter(p=>p.month).slice(0,3);
- return '<section class="welcome"><div><p class="eyebrow">The Mom Catalog</p><h1>What do you need<br>right now?</h1></div><img src="/pocket/ranger.webp" alt="Ranger, the Mom Catalog robot" width="82" height="120"></section>'
+ return '<section class="welcome"><div><p class="eyebrow">Pocket Mom by The Mom Catalog</p><h1>What do you need<br>right now?</h1></div><img src="/pocket/ranger.webp" alt="Ranger, the Mom Catalog robot" width="82" height="120"></section>'
  +'<button type="button" class="primary quick" data-action="quick"><span aria-hidden="true">+</span> Save a gift idea</button>'
- +'<nav class="tiles" aria-label="Pocket sections">'
+ +'<nav class="tiles" aria-label="Pocket Mom sections">'
  +tile("gifts","Gifts & birthdays",db.people.length?db.people.length+(db.people.length===1?" person":" people"):"Birthdays and gift ideas")
  +tile("sizes","Kids' sizes",db.kids.length?db.kids.length+(db.kids.length===1?" kid":" kids")+" saved":"Clothes, pants and shoes")
  +tile("sitter","Sitter sheet","Only what the sitter needs")
@@ -253,11 +253,11 @@ function home(){
  +'<a class="wide-link" href="#emergency"><span class="tile-icon">'+icons.emergency+'</span><span><b>Emergency card</b><small>'+(db.emergency?"Locked with your PIN":"Optional, locked with a PIN")+'</small></span><span aria-hidden="true">›</span></a>'
  +(upcoming.length?'<section class="panel"><div class="section-head"><h2>Coming up</h2><a href="#gifts">See all</a></div><ul class="plain">'+upcoming.map(p=>'<li class="upcoming"><b>'+esc(p.name)+'</b><span>'+esc(countdown(p))+'</span></li>').join("")+'</ul></section>':'')
  +'<section class="panel"><h2>Food decisions, handled</h2><div class="link-list"><a href="/fridge-to-dinner/">Fridge-to-Dinner <span aria-hidden="true">›</span></a><a href="/tools/ai-grocery-list-generator/">Grocery list maker <span aria-hidden="true">›</span></a><a href="/tools/weekly-meal-planner/">Weekly meal planner <span aria-hidden="true">›</span></a></div><p class="small">These are on the Mom Catalog website and need an internet connection.</p></section>'
- +'<details class="fold"><summary>Add Pocket to your home screen</summary>'+installHTML()+'</details>'
+ +'<details class="fold"><summary>Add Pocket Mom to your home screen</summary>'+installHTML()+'</details>'
  +'<section class="more-tools"><h2>More free tools</h2><div class="link-list"><a href="/tools/outing-packing-checklist/">Outing packing checklist <span aria-hidden="true">›</span></a><a href="/tools/waiting-room-games/">Waiting-room games <span aria-hidden="true">›</span></a><a href="/tools/fix-this-room/">Fix this room <span aria-hidden="true">›</span></a></div></section>';
 }
 function tile(id,title,sub){return '<a class="tile" href="#'+id+'"><span class="tile-icon">'+icons[id]+'</span><b>'+title+'</b><small>'+esc(sub)+'</small></a>';}
-function heading(title,sub){return '<div class="page-head"><a class="back" href="#home">‹ Pocket home</a><h1>'+esc(title)+'</h1>'+(sub?'<p>'+esc(sub)+'</p>':'')+'</div>';}
+function heading(title,sub){return '<div class="page-head"><a class="back" href="#home">‹ Pocket Mom home</a><h1>'+esc(title)+'</h1>'+(sub?'<p>'+esc(sub)+'</p>':'')+'</div>';}
 
 function giftSum(p){return p.gifts.reduce((s,g)=>s+Math.round(Number(g.price||0)*100),0)/100;}
 function budgetText(p){
@@ -306,7 +306,7 @@ function personDialog(id,after){
   });
  });
  if(id)$("#delete-person").onclick=async()=>{
-  if(await confirmBox("Delete "+p.name+"?","This deletes this person and all of their gift ideas from Pocket.","Delete person")){
+  if(await confirmBox("Delete "+p.name+"?","This deletes this person and all of their gift ideas from Pocket Mom.","Delete person")){
    attempt(()=>{commit(d=>{d.people=d.people.filter(x=>x.id!==id);});go("gifts");toast("Deleted.");});
   }else{render();}
  };
@@ -346,7 +346,7 @@ function giftDialog(personId,giftId){
  +field("price","Price in $ (optional)",v.price,"number",{attrs:'min="0" max="10000000" step="0.01" inputmode="decimal"'})
  +field("note","Note (optional)",v.note,"textarea",{max:1000})
  +field("status","Status",v.status,"select",{options:STATUSES})
- +'<div class="field"><label for="gift-photo">Photo (optional)</label><input type="file" id="gift-photo" accept="image/*"><small>Pocket makes the photo smaller and keeps it on this device.</small></div>'
+ +'<div class="field"><label for="gift-photo">Photo (optional)</label><input type="file" id="gift-photo" accept="image/*"><small>Pocket Mom makes the photo smaller and keeps it on this device.</small></div>'
  +'<div id="photo-preview"></div></details>'
  +'<p class="error" data-dialog-error role="alert"></p><div class="actions stack">'
  +(editing?'<button type="submit" class="primary">Save changes</button><button type="button" class="danger" id="delete-gift">Delete gift</button>':
@@ -404,7 +404,7 @@ function giftDialog(personId,giftId){
   else showError(new Error("Tap the name of the person this gift is for."));
  });
  if(editing)$("#delete-gift").onclick=async()=>{
-  if(await confirmBox("Delete this gift?","This removes the gift idea from Pocket.","Delete gift"))
+  if(await confirmBox("Delete this gift?","This removes the gift idea from Pocket Mom.","Delete gift"))
    attempt(()=>{commit(d=>{const p=d.people.find(x=>x.id===personId);if(p)p.gifts=p.gifts.filter(x=>x.id!==giftId);});render();toast("Gift deleted.");});
  };
  $("#f-idea").focus();
@@ -422,7 +422,7 @@ function calendar(p){
  const stamp=new Date().toISOString().replace(/[-:]/g,"").replace(/\.\d{3}/,"");
  let rule="FREQ=YEARLY";
  if(p.month===2&&p.day===29)rule="FREQ=YEARLY;BYMONTH=2;BYMONTHDAY=28,29;BYSETPOS=-1";
- const lines=["BEGIN:VCALENDAR","VERSION:2.0","PRODID:-//The Mom Catalog//Pocket//EN","CALSCALE:GREGORIAN","BEGIN:VEVENT",
+ const lines=["BEGIN:VCALENDAR","VERSION:2.0","PRODID:-//The Mom Catalog//Pocket Mom//EN","CALSCALE:GREGORIAN","BEGIN:VEVENT",
  "UID:"+p.id+"@pocket.momcatalog.com","DTSTAMP:"+stamp,"DTSTART;VALUE=DATE:"+fmt(start),"DTEND;VALUE=DATE:"+fmt(end),
  "RRULE:"+rule,"SUMMARY:"+icsEscape(p.name+"'s birthday"),"TRANSP:TRANSPARENT",
  "BEGIN:VALARM","TRIGGER:-P7D","ACTION:DISPLAY","DESCRIPTION:"+icsEscape(p.name+"'s birthday is in a week"),"END:VALARM","END:VEVENT","END:VCALENDAR"];
@@ -466,7 +466,7 @@ function kidDialog(id){
   commit(d=>{if(id){const i=d.kids.findIndex(x=>x.id===id);if(i<0)throw new Error("This size card was deleted.");d.kids[i]=kid;}else d.kids.push(kid);});
   closeDialog();render();toast("Size card saved.");
  });};
- if(id)$("#delete-kid").onclick=async()=>{if(await confirmBox("Delete this size card?","This removes "+k.name+"'s size card from Pocket.","Delete size card"))attempt(()=>{commit(d=>{d.kids=d.kids.filter(x=>x.id!==id);});render();toast("Deleted.");});};
+ if(id)$("#delete-kid").onclick=async()=>{if(await confirmBox("Delete this size card?","This removes "+k.name+"'s size card from Pocket Mom.","Delete size card"))attempt(()=>{commit(d=>{d.kids=d.kids.filter(x=>x.id!==id);});render();toast("Deleted.");});};
  $("#f-name").focus();
 }
 function sitterView(){
@@ -494,7 +494,7 @@ function updateSitterPreview(){
 function b64encode(bytes){let s="";for(const b of new Uint8Array(bytes))s+=String.fromCharCode(b);return btoa(s);}
 function b64decode(s){return Uint8Array.from(atob(s),c=>c.charCodeAt(0));}
 async function derive(pin,salt){
- if(!window.crypto||!crypto.subtle)throw new Error("Encryption isn't available here. Open Pocket over a secure https connection.");
+ if(!window.crypto||!crypto.subtle)throw new Error("Encryption isn't available here. Open Pocket Mom over a secure https connection.");
  const base=await crypto.subtle.importKey("raw",new TextEncoder().encode(pin),"PBKDF2",false,["deriveKey"]);
  return crypto.subtle.deriveKey({name:"PBKDF2",salt,iterations:600000,hash:"SHA-256"},base,{name:"AES-GCM",length:256},false,["encrypt","decrypt"]);
 }
@@ -527,7 +527,7 @@ function touchLock(){
 }
 const warnings='<div class="warning"><p><b>If you forget your PIN, this card can\'t be opened.</b> There is no reset, and we can\'t recover it for you.</p><p>This card is a personal reference, not medical advice.</p></div>';
 function medicalTips(){
- return '<section class="panel"><h2>Set up your phone\'s own emergency info too</h2><p>First responders won\'t know your Pocket PIN. Your phone can show basic medical information on its lock screen.</p>'
+ return '<section class="panel"><h2>Set up your phone\'s own emergency info too</h2><p>First responders won\'t know your Pocket Mom PIN. Your phone can show basic medical information on its lock screen.</p>'
  +'<h3>iPhone: Medical ID</h3><ol><li>Open the Health app and tap your profile picture.</li><li>Tap Medical ID, then Edit.</li><li>Add allergies, medications and emergency contacts.</li><li>Turn on Show When Locked and save.</li></ol>'
  +'<h3>Android</h3><ol><li>Open Settings and look for Safety &amp; emergency. The name varies by phone.</li><li>Add your medical information and emergency contacts.</li><li>Check whether this information shows on your lock screen.</li></ol>'
  +'<p>Update both places when something changes. Keep Social Security numbers, insurance card photos and other documents in a password manager, not here.</p></section>';
@@ -573,7 +573,7 @@ function emergencyDialog(index){
  if(!emergency)return;
  const editing=index!==undefined;
  const c=editing?emergency.cards[index]:{};
- openDialog(editing?"Edit emergency information":"Add to emergency card",'<form id="emergency-form"><p class="small">Don\'t enter Social Security numbers. Pocket doesn\'t store document scans.</p>'
+ openDialog(editing?"Edit emergency information":"Add to emergency card",'<form id="emergency-form"><p class="small">Don\'t enter Social Security numbers. Pocket Mom doesn\'t store document scans.</p>'
  +EMERGENCY.map(([k,l,t])=>t==="blood"?field(k,l,c[k]||"","select",{options:[["","Unknown or not added"],...["A+","A-","B+","B-","AB+","AB-","O+","O-"].map(x=>[x,x])]}):field(k,l,c[k]||"",t,{required:k==="name",max:1000})).join("")
  +'<p class="error" data-dialog-error role="alert"></p><div class="actions stack"><button class="primary" type="submit">Save encrypted information</button>'
  +(editing?'<button type="button" class="danger" id="delete-emergency-person">Remove this person</button>':'')+'</div></form>');
@@ -612,16 +612,16 @@ function emergencyPrint(){
 }
 function settingsView(){
  return heading("Settings")
- +'<section class="panel"><h2>Back up your Pocket</h2><p>If you lose your phone or clear your browser data, this information is gone unless you saved a backup.</p><button type="button" class="primary full" data-action="backup">Download backup</button><p class="small">The emergency card stays encrypted in the backup. The rest of the file is readable, so keep it somewhere private.</p></section>'
- +'<section class="panel"><h2>Restore a backup</h2><p>Restoring replaces everything currently in Pocket on this device.</p><div class="field"><label for="restore-file">Backup file (.json)</label><input type="file" id="restore-file" accept=".json,application/json"></div></section>'
+ +'<section class="panel"><h2>Back up your Pocket Mom</h2><p>If you lose your phone or clear your browser data, this information is gone unless you saved a backup.</p><button type="button" class="primary full" data-action="backup">Download backup</button><p class="small">The emergency card stays encrypted in the backup. The rest of the file is readable, so keep it somewhere private.</p></section>'
+ +'<section class="panel"><h2>Restore a backup</h2><p>Restoring replaces everything currently in Pocket Mom on this device.</p><div class="field"><label for="restore-file">Backup file (.json)</label><input type="file" id="restore-file" accept=".json,application/json"></div></section>'
  +'<section class="panel"><h2>Print</h2><p>Print your gifts, kids\' sizes and selected sitter details.</p><form id="print-form">'
  +'<label class="check"><input type="checkbox" name="print" value="gifts" checked><span>Gifts and birthdays</span></label>'
  +'<label class="check"><input type="checkbox" name="print" value="sizes" checked><span>Kids\' size cards</span></label>'
  +'<label class="check"><input type="checkbox" name="print" value="sitter" checked><span>Selected sitter details</span></label>'
  +'</form><button type="button" class="secondary full" data-action="print-all">Print selected lists</button><p class="small">To print your emergency card, unlock it and use Print emergency card there.</p></section>'
  +installHTML()
- +'<section class="panel"><h2>Your privacy</h2><p><b>Everything stays on this phone. We never see it.</b></p><p>No account, no ads and no analytics in Pocket. The emergency card is encrypted. Your other lists are stored without encryption in this browser, so lock your phone.</p><p>Made for adults. Nicknames are enough for kids.</p></section>'
- +'<section class="panel"><h2>Delete everything</h2><p>This removes all Pocket lists and your emergency card from this device.</p><button type="button" class="danger full" data-action="delete-all">Delete everything</button></section>';
+ +'<section class="panel"><h2>Your privacy</h2><p><b>Everything stays on this phone. We never see it.</b></p><p>No account, no ads and no analytics in Pocket Mom. The emergency card is encrypted. Your other lists are stored without encryption in this browser, so lock your phone.</p><p>Made for adults. Nicknames are enough for kids.</p></section>'
+ +'<section class="panel"><h2>Delete everything</h2><p>This removes all Pocket Mom lists and your emergency card from this device.</p><button type="button" class="danger full" data-action="delete-all">Delete everything</button></section>';
 }
 function route(){return (location.hash||"#home").slice(1).split("/")[0]||"home";}
 let previousRoute="home";
@@ -690,13 +690,13 @@ function bindEmergency(){
 async function restoreFile(e){
  const file=e.target.files[0];if(!file)return;
  try{
-  if(file.size>20*1024*1024)throw new Error("This file is too large to be a Pocket backup.");
+  if(file.size>20*1024*1024)throw new Error("This file is too large to be a Pocket Mom backup.");
   let parsed;
-  try{parsed=JSON.parse(await file.text());}catch(err){throw new Error("This file couldn't be read. Choose a backup downloaded from Pocket.");}
-  if(!parsed||parsed.app!=="Mom Catalog Pocket")throw new Error("This isn't a Mom Catalog Pocket backup.");
+  try{parsed=JSON.parse(await file.text());}catch(err){throw new Error("This file couldn't be read. Choose a backup downloaded from Pocket Mom.");}
+  if(!parsed||parsed.app!=="Pocket Mom"&&parsed.app!=="Mom Catalog Pocket")throw new Error("This isn't a Pocket Mom backup.");
   const restored=validate(parsed.data);
   e.target.value="";
-  if(await confirmBox("Restore this backup?","Everything currently saved in Pocket on this device will be replaced by this backup. Your emergency card, if included, will still need its original PIN.","Replace with backup")){
+  if(await confirmBox("Restore this backup?","Everything currently saved in Pocket Mom on this device will be replaced by this backup. Your emergency card, if included, will still need its original PIN.","Replace with backup")){
    lock(false);
    commit(d=>{Object.keys(d).forEach(k=>delete d[k]);Object.assign(d,restored);},true);
    render();toast("Backup restored.");
@@ -744,7 +744,7 @@ document.addEventListener("click",async e=>{
   else if(a==="backup"){
    if(loadError)throw new Error(loadError);
    fresh();
-   download("mom-catalog-pocket-"+today()+".json",JSON.stringify({app:"Mom Catalog Pocket",exportedAt:new Date().toISOString(),data:db},null,2),"application/json");
+   download("mom-catalog-pocket-"+today()+".json",JSON.stringify({app:"Pocket Mom",exportedAt:new Date().toISOString(),data:db},null,2),"application/json");
    toast("Backup downloaded.");
   }
   else if(a==="print-all"){
@@ -754,13 +754,13 @@ document.addEventListener("click",async e=>{
    if(selected.includes("gifts"))h+='<h2 class="print-section">Gifts & birthdays</h2>'+giftsPrint();
    if(selected.includes("sizes"))h+='<h2 class="print-section">Kids\' size cards</h2>'+sizesPrint();
    if(selected.includes("sitter"))h+='<h2 class="print-section">Sitter sheet</h2>'+(selectedSitter(db.sitter).length?dl(selectedSitter(db.sitter)):"<p>No sitter details selected.</p>");
-   printHTML("Mom Catalog Pocket",h);
+   printHTML("Pocket Mom",h);
   }
   else if(a==="delete-all"){
-   if(await confirmBox("Delete everything in Pocket?","All people, gifts, photos, sizes, sitter details and your emergency card will be deleted from this device. This can't be undone.","Delete everything")){
+   if(await confirmBox("Delete everything in Pocket Mom?","All people, gifts, photos, sizes, sitter details and your emergency card will be deleted from this device. This can't be undone.","Delete everything")){
     lock(false);
-    try{localStorage.removeItem(KEY);}catch(err){throw new Error("This browser didn't allow Pocket to delete its data.");}
-    db=empty();loadError="";$("#print-area").innerHTML="";render();toast("Everything in Pocket was deleted.");
+    try{localStorage.removeItem(KEY);}catch(err){throw new Error("This browser didn't allow Pocket Mom to delete its data.");}
+    db=empty();loadError="";$("#print-area").innerHTML="";render();toast("Everything in Pocket Mom was deleted.");
    }
   }
   else if(a==="install"&&installEvent){

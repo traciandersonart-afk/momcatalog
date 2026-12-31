@@ -1,7 +1,7 @@
 {
   "id": "/pocket/",
-  "name": "Mom Catalog Pocket",
-  "short_name": "Mom Pocket",
+  "name": "Pocket Mom",
+  "short_name": "Pocket Mom",
   "description": "A free, offline family organizer for your phone. Track gifts and birthdays, save kids' sizes and sitter details, pick a movie, and lock an optional emergency card. No account needed.",
   "start_url": "/pocket/",
   "scope": "/pocket/",
