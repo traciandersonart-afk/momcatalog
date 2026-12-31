@@ -1,0 +1,46 @@
+{
+  "id": "/pocket/",
+  "name": "Mom Catalog Pocket",
+  "short_name": "Mom Pocket",
+  "description": "A free, offline family organizer for your phone. Track gifts and birthdays, save kids' sizes and sitter details, pick a movie, and lock an optional emergency card. No account needed.",
+  "start_url": "/pocket/",
+  "scope": "/pocket/",
+  "display": "standalone",
+  "background_color": "#FAF4E8",
+  "theme_color": "#1D2D44",
+  "lang": "en",
+  "categories": [
+    "lifestyle",
+    "productivity"
+  ],
+  "icons": [
+    {
+      "src": "/pocket/icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "/pocket/icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "/pocket/icon-maskable-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "maskable"
+    }
+  ],
+  "shortcuts": [
+    {
+      "name": "Save a gift idea",
+      "url": "/pocket/#gifts"
+    },
+    {
+      "name": "Kids' sizes",
+      "url": "/pocket/#sizes"
+    }
+  ]
+}
