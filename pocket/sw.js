@@ -1,5 +1,5 @@
 /* Only public app files are cached here. Personal data stays in local storage. */
-const CACHE="momcatalog-pocket-v4";
+const CACHE="momcatalog-pocket-v5";
 const ASSETS=[
   "/pocket/",
   "/pocket/pocket.css",

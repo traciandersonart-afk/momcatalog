@@ -150,3 +150,10 @@ h1,h2,h3,.brand,.mv-card h3{font-family:"Poppins","Segoe UI",system-ui,sans-seri
 .bottom-nav a[aria-current=page]{background:#FED43B;box-shadow:inset 0 -3px 0 #1A1A1A}
 #toast{background:#1A1A1A;color:#FEF6EC}
 dialog{border:3px solid #1A1A1A;border-radius:22px}
+
+/* Accessible red buttons */
+html body .primary,html body .mv-primary,
+html body .primary:active,html body .mv-primary:active,
+html body .primary:focus,html body .mv-primary:focus{background:#E66455;color:#1A1A1A;text-shadow:none}
+html body .primary:hover,html body .mv-primary:hover{background:#ED8779;color:#1A1A1A;text-shadow:none}
+html body .primary:focus-visible,html body .mv-primary:focus-visible{outline:3px solid #1A1A1A;outline-offset:3px}

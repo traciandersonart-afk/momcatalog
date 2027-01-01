@@ -63,8 +63,8 @@ code,pre,kbd,samp{font-family:ui-monospace,SFMono-Regular,Menlo,Consolas,monospa
   border-radius:999px!important;font-family:"Poppins",sans-serif!important;font-weight:700!important;
 }
 .btn-orange,.hs-btn,.cal-btn,.mcb-btn,.mc-invite a.mc-invite__button,.mc-pocket-promo a[href="/pocket/"]{
-  background:var(--dd-red)!important;border:3px solid var(--dd-ink)!important;color:#fff!important;
-  box-shadow:4px 4px 0 var(--dd-ink)!important;text-shadow:0 1px 0 rgba(26,26,26,.18);
+  background:var(--dd-red)!important;border:3px solid var(--dd-ink)!important;color:var(--dd-ink)!important;
+  box-shadow:4px 4px 0 var(--dd-ink)!important;text-shadow:none;
 }
 .btn-orange:hover,.hs-btn:hover,.cal-btn:hover,.mcb-btn:hover,.mc-invite a.mc-invite__button:hover,.mc-pocket-promo a[href="/pocket/"]:hover{
   background:var(--dd-red-dark)!important;border-color:var(--dd-ink)!important;color:#fff!important;
@@ -222,3 +222,130 @@ a.card.dd-closet-tool .dd-scene-toolcard{width:min(100%,360px);margin:16px auto 
  table.ftable{display:block;width:100%;max-width:100%;min-width:0;box-sizing:border-box;overflow-x:auto;-webkit-overflow-scrolling:touch}
 }
 .article a{overflow-wrap:anywhere}
+
+/* ---------- Accessible red buttons ---------- */
+html body .btn-orange,
+html body .btn-primary,
+html body .hs-btn,
+html body .cal-btn,
+html body .mcb-btn,
+html body .mc-invite a.mc-invite__button,
+html body .mc-pocket-promo a,
+html body .mc-pocket-promo a[href="/pocket/"],
+html body .dd-btn:not(.dd-btn-ghost),
+html body .copy-fridge,
+html body .mv-primary,
+html body .btn-orange:focus,
+html body .btn-primary:focus,
+html body .hs-btn:focus,
+html body .cal-btn:focus,
+html body .mcb-btn:focus,
+html body .mc-invite a.mc-invite__button:focus,
+html body .mc-pocket-promo a:focus,
+html body .mc-pocket-promo a[href="/pocket/"]:focus,
+html body .dd-btn:not(.dd-btn-ghost):focus,
+html body .copy-fridge:focus,
+html body .mv-primary:focus,
+html body .btn-orange:focus-visible,
+html body .btn-primary:focus-visible,
+html body .hs-btn:focus-visible,
+html body .cal-btn:focus-visible,
+html body .mcb-btn:focus-visible,
+html body .mc-invite a.mc-invite__button:focus-visible,
+html body .mc-pocket-promo a:focus-visible,
+html body .mc-pocket-promo a[href="/pocket/"]:focus-visible,
+html body .dd-btn:not(.dd-btn-ghost):focus-visible,
+html body .copy-fridge:focus-visible,
+html body .mv-primary:focus-visible,
+html body .btn-orange:active,
+html body .btn-primary:active,
+html body .hs-btn:active,
+html body .cal-btn:active,
+html body .mcb-btn:active,
+html body .mc-invite a.mc-invite__button:active,
+html body .mc-pocket-promo a:active,
+html body .mc-pocket-promo a[href="/pocket/"]:active,
+html body .dd-btn:not(.dd-btn-ghost):active,
+html body .copy-fridge:active,
+html body .mv-primary:active{
+ background:#E66455!important;color:#1A1A1A!important;text-shadow:none!important;
+}
+html body .btn-orange:hover,
+html body .btn-primary:hover,
+html body .hs-btn:hover,
+html body .cal-btn:hover,
+html body .mcb-btn:hover,
+html body .mc-invite a.mc-invite__button:hover,
+html body .mc-pocket-promo a:hover,
+html body .mc-pocket-promo a[href="/pocket/"]:hover,
+html body .dd-btn:not(.dd-btn-ghost):hover,
+html body .copy-fridge:hover,
+html body .mv-primary:hover,
+html body .btn-orange:hover:focus,
+html body .btn-primary:hover:focus,
+html body .hs-btn:hover:focus,
+html body .cal-btn:hover:focus,
+html body .mcb-btn:hover:focus,
+html body .mc-invite a.mc-invite__button:hover:focus,
+html body .mc-pocket-promo a:hover:focus,
+html body .mc-pocket-promo a[href="/pocket/"]:hover:focus,
+html body .dd-btn:not(.dd-btn-ghost):hover:focus,
+html body .copy-fridge:hover:focus,
+html body .mv-primary:hover:focus{
+ background:#ED8779!important;color:#1A1A1A!important;text-shadow:none!important;
+}
+html body .btn-orange:focus-visible,
+html body .btn-primary:focus-visible,
+html body .hs-btn:focus-visible,
+html body .cal-btn:focus-visible,
+html body .mcb-btn:focus-visible,
+html body .mc-invite a.mc-invite__button:focus-visible,
+html body .mc-pocket-promo a:focus-visible,
+html body .mc-pocket-promo a[href="/pocket/"]:focus-visible,
+html body .dd-btn:not(.dd-btn-ghost):focus-visible,
+html body .copy-fridge:focus-visible,
+html body .mv-primary:focus-visible{
+ outline:3px solid #1A1A1A!important;outline-offset:3px;
+}
+html body footer :is(.btn-orange,.btn-primary,.hs-btn,.cal-btn,.mcb-btn,.dd-btn:not(.dd-btn-ghost)):focus-visible{
+ outline-color:#FED43B!important;
+}
+html body .mc-optin .ml-embedded #mlb2-50414478.ml-form-embedContainer .ml-form-embedWrapper .ml-form-embedBody .ml-form-embedSubmit button,html body .mc-optin .ml-embedded #mlb2-50414478.ml-form-embedContainer .ml-form-embedWrapper .ml-form-embedBody .ml-form-embedSubmit button:focus,html body .mc-optin .ml-embedded #mlb2-50414478.ml-form-embedContainer .ml-form-embedWrapper .ml-form-embedBody .ml-form-embedSubmit button:focus-visible,html body .mc-optin .ml-embedded #mlb2-50414478.ml-form-embedContainer .ml-form-embedWrapper .ml-form-embedBody .ml-form-embedSubmit button:active{
+ background-color:#E66455!important;color:#1A1A1A!important;text-shadow:none!important;
+}
+html body .mc-optin .ml-embedded #mlb2-50414478.ml-form-embedContainer .ml-form-embedWrapper .ml-form-embedBody .ml-form-embedSubmit button:hover,html body .mc-optin .ml-embedded #mlb2-50414478.ml-form-embedContainer .ml-form-embedWrapper .ml-form-embedBody .ml-form-embedSubmit button.primary:hover,html body .mc-optin .ml-embedded #mlb2-50414478.ml-form-embedContainer .ml-form-embedWrapper .ml-form-embedBody .ml-form-embedSubmit button.primary:hover:focus,html body .mc-optin .ml-embedded #mlb2-50414478.ml-form-embedContainer .ml-form-embedWrapper .ml-form-embedBody .ml-form-embedSubmit button:hover:focus{
+ background-color:#ED8779!important;color:#1A1A1A!important;text-shadow:none!important;
+}
+html body .mc-optin .ml-embedded #mlb2-50414478.ml-form-embedContainer .ml-form-embedWrapper .ml-form-embedBody .ml-form-embedSubmit button:focus-visible{outline:3px solid #1A1A1A!important;outline-offset:3px}
+
+/* Red price labels */
+html body :is(.db-price,.db-save,.mc-price,.vb-kit-price,.freecard .tag,.vb-tag,.step .num,.badge-live,.fd-tag,.kit-feature .tag){
+ color:#1A1A1A!important;text-shadow:none!important;
+}
+
+/* Preserve dark secondary buttons and copied states */
+html body .mcb-btn.mcb-navy,
+html body .mcb-btn.mcb-navy:hover,
+html body .mcb-btn.mcb-navy:focus,
+html body .mcb-btn.mcb-navy:focus-visible,
+html body .mcb-btn.mcb-navy:active,
+html body .mcb-btn.mcb-navy:hover:focus{background:#1A1A1A!important;color:#FFFFFF!important}
+html body .mcb-btn.mcb-navy:hover{background:#333333!important;color:#FFFFFF!important}
+html body .copy-btn[data-copied='true'],
+html body .copy-btn[data-copied='true']:hover,
+html body .copy-btn[data-copied='true']:focus,
+html body .copy-btn[data-copied='true']:focus-visible,
+html body .copy-btn[data-copied='true']:active,
+html body .copy-btn[data-copied='true']:hover:focus,
+html body .btn-orange[data-copied='true'],
+html body .btn-orange[data-copied='true']:hover,
+html body .btn-orange[data-copied='true']:focus,
+html body .btn-orange[data-copied='true']:focus-visible,
+html body .btn-orange[data-copied='true']:active,
+html body .btn-orange[data-copied='true']:hover:focus,
+html body .fridgecard .copy-fridge[data-copied='true'],
+html body .fridgecard .copy-fridge[data-copied='true']:hover,
+html body .fridgecard .copy-fridge[data-copied='true']:focus,
+html body .fridgecard .copy-fridge[data-copied='true']:focus-visible,
+html body .fridgecard .copy-fridge[data-copied='true']:active,
+html body .fridgecard .copy-fridge[data-copied='true']:hover:focus{background:#1A1A1A!important;color:#FEF6EC!important}
