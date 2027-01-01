@@ -1,0 +1,76 @@
+/* Doodle Kindle covers */
+picture.kc-picture{display:contents}
+picture.kc-picture > source{display:none!important}
+img.kc-cover{display:block;max-width:100%;object-fit:contain;object-position:center}
+
+@media (min-width:860px){
+ main .wrap:has(> div > picture.kc-picture > .guide-cover){
+   display:grid;
+   grid-template-columns:minmax(240px,380px) minmax(0,1fr);
+   gap:28px 40px;
+   align-items:start;
+ }
+}
+img.guide-cover.kc-cover{width:100%;max-width:380px;height:auto;aspect-ratio:5/8;margin:0 auto;border:2px solid #1A1A1A;border-radius:10px}
+img.free-cover.kc-cover,.prcard img.kc-cover{display:block;width:100%;max-width:240px;height:auto;aspect-ratio:5/8;margin:12px auto;padding:0;border:2px solid #1A1A1A;border-radius:10px}
+
+.flag-feature .flag-cover img.kc-cover{width:100%;max-width:320px;height:auto;max-height:none;aspect-ratio:5/8;margin:0 auto;border:2px solid #1A1A1A;border-radius:10px}
+
+.guide img.kc-cover,
+.guide>a:first-child img.kc-cover,
+.card img.kc-cover,
+.mc-cover img.kc-cover,
+.mc-card .mc-cover img.kc-cover,
+.postgrid .postcard img.kc-cover{
+ box-sizing:border-box;
+ display:block;
+ width:100%;
+ height:360px;
+ max-height:none;
+ aspect-ratio:auto;
+ object-fit:contain;
+ padding:18px;
+ margin:0;
+ background:var(--kc-tint,#FEF6EC);
+ border:0;
+ border-radius:0;
+}
+.postgrid .postcard img.kc-cover{height:300px;border-bottom:2px solid #1A1A1A}
+.mc-card .mc-cover{align-items:stretch}
+.mc-cover:has(img.kc-cover),.mc-card .mc-cover:has(img.kc-cover){display:block;padding:0;overflow:hidden;border-radius:18px 18px 0 0}
+.mc-card .mc-cover img.kc-cover{height:300px}
+
+section.kc-section{background:#FEF6EC;padding:48px 0 52px;color:#1A1A1A}
+.kc-section .wrap{max-width:1160px;margin:0 auto;padding-left:20px;padding-right:20px;box-sizing:border-box}
+.kc-section .kc-kicker{font-family:"Poppins",sans-serif;font-size:13px;font-weight:700;letter-spacing:.12em;text-transform:uppercase;color:#C94A3C;text-align:center;margin:0 0 8px}
+.kc-section h2{font-family:"Poppins",sans-serif!important;font-size:clamp(32px,4vw,44px);line-height:1.15;text-align:center;color:#1A1A1A;margin:0 0 12px}
+.kc-section .kc-lede{font-family:"Poppins",sans-serif;font-size:17px;line-height:1.5;text-align:center;margin:0 auto 30px;max-width:620px;color:#1A1A1A}
+.kc-section .kc-grid{list-style:none;display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:30px 24px;margin:0;padding:0}
+.kc-section .kc-grid>li{margin:0;padding:0;list-style:none;min-width:0}
+.kc-section a.kc-book{display:flex;flex-direction:column;gap:12px;text-decoration:none;color:#1A1A1A;border-radius:10px}
+.kc-section img.kc-cover{display:block;width:100%;height:auto;max-width:100%;aspect-ratio:5/8;object-fit:contain;border:2px solid #1A1A1A;border-radius:8px;box-shadow:4px 4px 0 rgba(26,26,26,.85);background:var(--kc-tint,#FEF6EC);box-sizing:border-box;transition:transform .15s ease}
+.kc-section .kc-title{font-family:"Poppins",sans-serif;font-size:16px;line-height:1.35;font-weight:600;text-align:center;padding:0 4px}
+.kc-section a.kc-book:hover img.kc-cover{transform:translate(-2px,-2px)}
+.kc-section a.kc-book:hover .kc-title{text-decoration:underline;text-decoration-color:#E66455;text-decoration-thickness:2px;text-underline-offset:3px}
+.kc-section a.kc-book:focus-visible{outline:3px solid #E66455;outline-offset:7px}
+@media(max-width:700px){
+ .kc-section{padding:34px 0 40px}
+ .kc-section .kc-grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:24px 16px}
+ .kc-section .kc-lede{font-size:15px;margin-bottom:24px}
+ .kc-section .kc-title{font-size:14px}
+ .kc-section img.kc-cover{box-shadow:3px 3px 0 rgba(26,26,26,.85)}
+ .guide img.kc-cover,.guide>a:first-child img.kc-cover,.card img.kc-cover,.mc-cover img.kc-cover,.mc-card .mc-cover img.kc-cover,.postgrid .postcard img.kc-cover{height:300px;padding:12px}
+ img.guide-cover.kc-cover{max-width:280px}
+}
+@media(prefers-reduced-motion:reduce){
+ .kc-section img.kc-cover{transition:none}
+ .kc-section a.kc-book:hover img.kc-cover{transform:none}
+}
+img.kc-hello-helper{--kc-tint:#DFEFF9}
+img.kc-makers-back-office{--kc-tint:#FFF6D6}
+img.kc-adhd-daily-helper{--kc-tint:#DCEDED}
+img.kc-sellers-daily-helper{--kc-tint:#F9EBD7}
+img.kc-family-command-center{--kc-tint:#F8E4E6}
+img.kc-kids-guide-to-bots{--kc-tint:#FBE4DD}
+img.kc-mom-and-dads-ai-helper{--kc-tint:#FEF6EC}
+img.kc-moderation-helper{--kc-tint:#DFEFF9}
