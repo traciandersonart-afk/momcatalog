@@ -18,7 +18,7 @@
 .mv-primary{background:#E66455;border-color:#E66455;color:#fff}
 .mv-secondary{background:#FEF6EC;color:#1A1A1A}
 .mv-card{background:#fff;border:2px solid #1A1A1A;border-radius:14px;padding:16px;margin:14px 0;overflow-wrap:anywhere}
-.mv-card h3{font-family:Arvo,Georgia,serif;font-size:22px;margin:4px 0 8px;line-height:1.2}
+.mv-card h3{font-family:"Poppins",Georgia,serif;font-size:22px;margin:4px 0 8px;line-height:1.2}
 .mv-card p{margin:6px 0}
 .mv-meta{font-size:14px;color:#1A1A1A;font-weight:800;margin:0}
 .mv-chosen{border:3px solid #65B5E4;background:#FEF6EC}
@@ -34,8 +34,8 @@
 *{box-sizing:border-box}
 [hidden]{display:none!important}
 html{background:#FEF6EC;scroll-behavior:smooth}
-body{margin:0;background:#FEF6EC;color:#1A1A1A;font-family:Nunito,"Segoe UI",sans-serif;font-size:17px;line-height:1.5}
-h1,h2,h3{font-family:Arvo,Georgia,serif;font-weight:700;font-style:normal;line-height:1.15;margin:0 0 10px;color:#1A1A1A;overflow-wrap:anywhere}
+body{margin:0;background:#FEF6EC;color:#1A1A1A;font-family:"Poppins","Segoe UI",sans-serif;font-size:17px;line-height:1.5}
+h1,h2,h3{font-family:"Poppins",Georgia,serif;font-weight:700;font-style:normal;line-height:1.15;margin:0 0 10px;color:#1A1A1A;overflow-wrap:anywhere}
 h1{font-size:32px}h2{font-size:23px}h3{font-size:18px}
 p{margin:0 0 12px}a{color:#1A1A1A;text-underline-offset:3px}
 button,input,select,textarea{font-family:inherit}
@@ -43,7 +43,7 @@ button{touch-action:manipulation}
 :focus-visible{outline:3px solid #65B5E4;outline-offset:3px}
 .topbar{background:#1A1A1A;color:#FEF6EC;padding:env(safe-area-inset-top) 0 0}
 .topbar-inner{max-width:760px;margin:auto;padding:10px 16px;display:flex;align-items:center;justify-content:space-between;gap:10px}
-.brand{display:flex;align-items:center;gap:10px;color:#FEF6EC;text-decoration:none;font-family:Arvo,Georgia,serif;font-weight:700;font-size:18px;min-height:44px}
+.brand{display:flex;align-items:center;gap:10px;color:#FEF6EC;text-decoration:none;font-family:"Poppins",Georgia,serif;font-weight:700;font-size:18px;min-height:44px}
 .brand img{width:36px;height:36px;border-radius:50%}
 .topbar nav a{display:flex;align-items:center;min-height:44px;color:#FEF6EC;padding:0 8px;font-weight:700}
 .privacy{max-width:760px;margin:auto;padding:10px 16px 0;font-size:14px;font-weight:700;text-align:center;color:#1A1A1A}
@@ -60,12 +60,12 @@ button:disabled{opacity:.6;cursor:wait}
 .full{width:100%}.quick{width:100%;min-height:60px;font-size:19px;margin-bottom:18px}.quick span{font-size:30px;line-height:1}
 .tiles{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px;margin-bottom:12px}
 .tile{display:flex;flex-direction:column;align-items:flex-start;gap:5px;min-height:132px;padding:16px;background:#FFF1CC;border:1px solid #1A1A1A;border-radius:18px;text-decoration:none}
-.tile b{font-family:Arvo,Georgia,serif;font-size:19px;line-height:1.2;margin-top:5px}
+.tile b{font-family:"Poppins",Georgia,serif;font-size:19px;line-height:1.2;margin-top:5px}
 .tile small,.wide-link small{font-size:14px;line-height:1.3;color:#1A1A1A}
 .tile-icon{display:block;width:30px;height:30px;color:#1A1A1A;flex:none}
 svg{width:100%;height:100%;fill:none;stroke:currentColor;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round}
 .wide-link{display:flex;align-items:center;gap:12px;padding:14px 16px;min-height:70px;background:#FFF1CC;border:1px solid #1A1A1A;border-radius:18px;text-decoration:none;margin-bottom:16px}
-.wide-link>span:nth-child(2){flex:1;display:flex;flex-direction:column}.wide-link b{font-family:Arvo,Georgia,serif;font-size:18px}
+.wide-link>span:nth-child(2){flex:1;display:flex;flex-direction:column}.wide-link b{font-family:"Poppins",Georgia,serif;font-size:18px}
 .panel{background:#FFF1CC;border:1px solid #1A1A1A;border-radius:18px;padding:18px;margin:16px 0;min-width:0;overflow-wrap:anywhere}
 .section-head{display:flex;justify-content:space-between;align-items:flex-start;gap:10px}.section-head h2{margin-bottom:6px}
 .section-head>a{min-height:44px;display:flex;align-items:center}
@@ -88,7 +88,7 @@ fieldset{border:0;padding:0;margin:0 0 12px;min-width:0}legend{font-weight:800;p
 .sitter-field .field>label{font-size:14px;font-weight:600}
 .size-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:8px;margin:14px 0}
 .size-grid div{background:#FEF6EC;padding:10px;border-radius:10px;text-align:center}
-.size-grid dt{font-size:13px;font-weight:700}.size-grid dd{font-family:Arvo,Georgia,serif;font-weight:700;font-size:20px;margin:4px 0 0;overflow-wrap:anywhere}
+.size-grid dt{font-size:13px;font-weight:700}.size-grid dd{font-family:"Poppins",Georgia,serif;font-weight:700;font-size:20px;margin:4px 0 0;overflow-wrap:anywhere}
 .details-list{margin:0}.details-list>div{margin:10px 0}.details-list dt{font-weight:800}.details-list dd{margin:2px 0 0}
 .pre{white-space:pre-wrap;overflow-wrap:anywhere}
 .countdown{color:#1A1A1A;font-weight:800;margin:0}.budget{font-size:15px;margin:12px 0}.over{color:#A1261B;font-weight:800}
@@ -157,3 +157,9 @@ html body .primary:active,html body .mv-primary:active,
 html body .primary:focus,html body .mv-primary:focus{background:#E66455;color:#1A1A1A;text-shadow:none}
 html body .primary:hover,html body .mv-primary:hover{background:#ED8779;color:#1A1A1A;text-shadow:none}
 html body .primary:focus-visible,html body .mv-primary:focus-visible{outline:3px solid #1A1A1A;outline-offset:3px}
+
+/* Jan 1 2027 brand sweep: Poppins on tile labels that still rendered "Poppins" */
+html body,
+html body *:not(code):not(pre):not(kbd):not(samp){
+  font-family:"Poppins","Segoe UI",system-ui,sans-serif!important;
+}

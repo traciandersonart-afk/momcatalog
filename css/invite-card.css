@@ -2,18 +2,18 @@
 @font-face{font-family:"Arvo";src:url(/assets/fonts/Arvo-Bold.ttf) format("truetype");font-weight:700;font-style:normal;font-display:swap}
 @font-face{font-family:"MC Invite Nunito";src:url(/assets/fonts/Nunito-Regular.ttf) format("truetype");font-weight:400;font-style:normal;font-display:swap}
 @font-face{font-family:"MC Invite Nunito";src:url(/assets/fonts/Nunito-ExtraBold.ttf) format("truetype");font-weight:800;font-style:normal;font-display:swap}
-.mc-invite{display:block;box-sizing:border-box;width:100%;max-width:1080px;margin:0 auto;padding:28px 16px;background:#FEF6EC;color:#1A1A1A;font-family:"MC Invite Nunito",Nunito,Arial,sans-serif;text-align:left;clear:both}
+.mc-invite{display:block;box-sizing:border-box;width:100%;max-width:1080px;margin:0 auto;padding:28px 16px;background:#FEF6EC;color:#1A1A1A;font-family:"Poppins","Poppins",Arial,sans-serif;text-align:left;clear:both}
 .mc-invite,.mc-invite *{box-sizing:border-box}
 .mc-invite .mc-invite__card{display:grid;grid-template-columns:72px minmax(0,1fr) auto;align-items:center;gap:20px;width:100%;margin:0;padding:28px;background:#FFF1CC;color:#1A1A1A;border:1px solid #1A1A1A;border-top:5px solid #65B5E4;border-radius:18px}
 .mc-invite img.mc-invite__mascot{display:block;width:72px;height:72px;max-width:100%;margin:0;padding:0;border:0;border-radius:50%;object-fit:contain;background:#FEF6EC}
 .mc-invite .mc-invite__content{min-width:0}
-.mc-invite h2.mc-invite__title{font-family:"Arvo",Georgia,serif;font-weight:700;font-style:normal;font-size:clamp(24px,3vw,30px);line-height:1.2;letter-spacing:normal;text-transform:none;text-align:left;color:#1A1A1A;margin:0 0 8px;padding:0}
-.mc-invite p.mc-invite__text{font-family:"MC Invite Nunito",Nunito,Arial,sans-serif;font-size:17px;font-weight:400;font-style:normal;line-height:1.5;color:#1A1A1A;margin:0;padding:0;text-align:left;overflow-wrap:anywhere}
+.mc-invite h2.mc-invite__title{font-family:"Poppins",Georgia,serif;font-weight:700;font-style:normal;font-size:clamp(24px,3vw,30px);line-height:1.2;letter-spacing:normal;text-transform:none;text-align:left;color:#1A1A1A;margin:0 0 8px;padding:0}
+.mc-invite p.mc-invite__text{font-family:"Poppins","Poppins",Arial,sans-serif;font-size:17px;font-weight:400;font-style:normal;line-height:1.5;color:#1A1A1A;margin:0;padding:0;text-align:left;overflow-wrap:anywhere}
 .mc-invite .mc-invite__action{display:flex;flex-direction:column;align-items:center;gap:8px;min-width:0}
-.mc-invite a.mc-invite__button{display:inline-flex;align-items:center;justify-content:center;min-height:48px;max-width:100%;margin:0;padding:12px 22px;border:2px solid #E66455;border-radius:999px;background:#E66455;color:#FFFFFF!important;font-family:"MC Invite Nunito",Nunito,Arial,sans-serif;font-size:17px;font-weight:800;font-style:normal;line-height:1.2;text-align:center;text-decoration:none;box-shadow:none;cursor:pointer}
+.mc-invite a.mc-invite__button{display:inline-flex;align-items:center;justify-content:center;min-height:48px;max-width:100%;margin:0;padding:12px 22px;border:2px solid #E66455;border-radius:999px;background:#E66455;color:#FFFFFF!important;font-family:"Poppins","Poppins",Arial,sans-serif;font-size:17px;font-weight:800;font-style:normal;line-height:1.2;text-align:center;text-decoration:none;box-shadow:none;cursor:pointer}
 .mc-invite a.mc-invite__button:hover{background:#C94A3C;border-color:#C94A3C;color:#FFFFFF!important}
 .mc-invite a.mc-invite__button:focus-visible{outline:3px solid #1A1A1A;outline-offset:3px}
-.mc-invite p.mc-invite__note{font-family:"MC Invite Nunito",Nunito,Arial,sans-serif;font-size:12px;font-weight:400;font-style:normal;line-height:1.4;color:#1A1A1A;margin:0;padding:0;text-align:center}
+.mc-invite p.mc-invite__note{font-family:"Poppins","Poppins",Arial,sans-serif;font-size:12px;font-weight:400;font-style:normal;line-height:1.4;color:#1A1A1A;margin:0;padding:0;text-align:center}
 @media(max-width:800px){
  .mc-invite .mc-invite__card{grid-template-columns:60px minmax(0,1fr);gap:16px 14px;padding:22px}
  .mc-invite img.mc-invite__mascot{width:60px;height:60px}

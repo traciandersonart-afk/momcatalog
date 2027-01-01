@@ -1,8 +1,8 @@
 /* The Mom Catalog share bar. Include with /assets/share.js. No trackers. */
 .share-bar{margin:22px 0 0}
-.share-bar .share-label{font-weight:800;font-size:13px;letter-spacing:.12em;text-transform:uppercase;color:var(--orange-text,#E66455);margin:0 0 10px;font-family:var(--sans,Nunito,system-ui,sans-serif)}
+.share-bar .share-label{font-weight:800;font-size:13px;letter-spacing:.12em;text-transform:uppercase;color:var(--orange-text,#E66455);margin:0 0 10px;font-family:var(--sans,"Poppins",system-ui,sans-serif)}
 .share-actions{display:flex;flex-wrap:wrap;gap:8px}
-.share-btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;min-height:44px;padding:8px 14px;border-radius:999px;border:2px solid var(--line,#1A1A1A);background:#fff;color:var(--green,#1A1A1A);font-family:var(--sans,Nunito,system-ui,sans-serif);font-weight:800;font-size:14px;text-decoration:none;cursor:pointer;line-height:1}
+.share-btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;min-height:44px;padding:8px 14px;border-radius:999px;border:2px solid var(--line,#1A1A1A);background:#fff;color:var(--green,#1A1A1A);font-family:var(--sans,"Poppins",system-ui,sans-serif);font-weight:800;font-size:14px;text-decoration:none;cursor:pointer;line-height:1}
 .share-btn:hover,.share-btn:focus-visible{border-color:var(--green,#1A1A1A);background:var(--sage,#FFF1CC);outline:none}
 .share-btn svg{flex:none;display:block;fill:currentColor}
 .share-band{background:var(--sage,#FFF1CC);border-top:2px solid var(--line,#1A1A1A);padding:28px 0}

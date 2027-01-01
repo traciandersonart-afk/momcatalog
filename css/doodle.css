@@ -349,3 +349,9 @@ html body .fridgecard .copy-fridge[data-copied='true']:focus,
 html body .fridgecard .copy-fridge[data-copied='true']:focus-visible,
 html body .fridgecard .copy-fridge[data-copied='true']:active,
 html body .fridgecard .copy-fridge[data-copied='true']:hover:focus{background:#1A1A1A!important;color:#FEF6EC!important}
+
+/* Jan 1 2027 brand sweep: Poppins on leftovers that still rendered "Poppins" or "Poppins" */
+html body,
+html body *:not(code):not(pre):not(kbd):not(samp){
+  font-family:"Poppins","Segoe UI",system-ui,sans-serif!important;
+}
